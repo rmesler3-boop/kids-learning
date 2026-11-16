@@ -1,0 +1,130 @@
+{
+ "date": "2026-11-20",
+ "subject": "language arts",
+ "theme": "Space & the Moon",
+ "henry": {
+  "title": "Two Worlds in Three Sentences",
+  "mission": "Collect two describing words for Venus and two for Enceladus, then write 3 sentences that compare them, including one simile.",
+  "done": "Both word pairs are filled, and your 3 sentences are written.",
+  "words": [
+   [
+    "adjective",
+    "a word that tells how something looks"
+   ],
+   [
+    "simile",
+    "a comparison that uses like or as"
+   ],
+   [
+    "pale",
+    "light in color"
+   ],
+   [
+    "hazy",
+    "hard to see far"
+   ]
+  ],
+  "flow": [
+   {
+    "title": "Describing words on Venus",
+    "teach": "<p>A describing word tells how something looks. <b>Example, about a playground, not about space:</b> The playground was noisy and bright.</p><p>Drive on Venus. Pick two words that match what you see. You may use the bank or your own words: hazy, bright, pale, rough, smooth, dark, rocky, cracked.</p>",
+    "pics": [
+     [
+      "guides/draw-wasd.svg",
+      "W A S D. Stop and look close, then far."
+     ]
+    ],
+    "sheet": "Venus place name:<div class=\"line\"></div>Two words for how it looks: <span class=\"blank\"></span> and <span class=\"blank\"></span>"
+   },
+   {
+    "title": "Describing words on Enceladus",
+    "teach": "<p>Do the same on the second world. A pale or bright look tells how it looks. It does not tell you what the ground is made of.</p>",
+    "sheet": "Enceladus place name:<div class=\"line\"></div>Two words for how it looks: <span class=\"blank\"></span> and <span class=\"blank\"></span>"
+   },
+   {
+    "title": "Three sentences and one simile",
+    "teach": "<p>A simile compares two different things with <b>like</b> or <b>as</b>.</p><p><b>Example, still about a playground:</b> The slide was as shiny as a spoon.</p><p>Write only 3 sentences. Use your words from Tasks 1 and 2.</p>",
+    "sheet": "On Venus, it looked <span class=\"blank\"></span> and <span class=\"blank\"></span>.<div class=\"line\"></div>But on Enceladus, it looked <span class=\"blank\"></span> and <span class=\"blank\"></span>.<div class=\"line\"></div>One place looked as <span class=\"blank\"></span> as <span class=\"blank\"></span>.<div class=\"line\"></div>"
+   }
+  ],
+  "challenge": "<p>Optional fourth sentence. NASA's Venus fact sheet lists thick carbon-dioxide air and an average temperature of 737 K (464 C). NASA's Enceladus page says it is an icy moon and the most reflective body in the solar system. Add one of those facts and write NASA next to it. Your three sentences stay about what you saw.</p>",
+  "adult": "<p><b>Your setup time is not part of his 15 minutes.</b> Open Regolith yourself. Press H and follow H. Do not overwrite a save. Land on a readable Venus name, then a readable Enceladus name. He uses only W A S D. Pause the timer while you switch. Both boys can share the landing.</p><p>Venus menu names from older visits included Venera 13 and Alpha regions, but use whatever readable name you see. Enceladus choices include Tiger stripes (Baghdad Sulcus), the circumpolar ridge belt, or Saturn-facing cratered plains. Do not require a jet, frost, or ice. A pale look is not proof of ice.</p><p>If a world will not load, he can use a NASA photo and write photo by that row. Sources for the optional fact: NASA Venus fact sheet (92 bars, about 96.5 percent carbon dioxide, 737 K) and the NASA Enceladus page (icy, most reflective body). Do not grade colors. No jump test. Skip Titan, Io, and Europa.</p>",
+  "parentKey": {
+   "assess": "Score two look-words for each world and 3 sentences that follow the starters, with like or as in sentence 3. Words should match what he says he saw. Do not require the word ice. The NASA sentence is not scored.",
+   "items": [
+    {
+     "q": "1",
+     "a": "A readable place name and two describing words tied to what he saw."
+    },
+    {
+     "q": "2",
+     "a": "A readable place name and two describing words tied to what he saw."
+    },
+    {
+     "q": "3",
+     "a": "Three sentences on their own lines. Example shape: On Venus, it looked dark and rough. But on Enceladus, it looked pale and smooth. One place looked as pale as a sheet of paper. Sentence 3 needs like or as."
+    }
+   ]
+  }
+ },
+ "frankie": {
+  "title": "Light, Dark, or Other",
+  "mission": "Look at Venus and Enceladus, mark light, dark, or other, count what you point to, and write fog.",
+  "done": "Both worlds are marked and counted, the words are matched, and you wrote fog.",
+  "flow": [
+   {
+    "title": "Two worlds",
+    "teach": "<p>Grown-up, read aloud. He drives a little with W and points at things he chooses. Light, dark, or other are all fine.</p>",
+    "pics": [
+     [
+      "guides/draw-wasd.svg",
+      "W to roll a little, then stop."
+     ],
+     [
+      "guides/card-count.svg",
+      "Point, then count your points."
+     ]
+    ],
+    "sheets": [
+     "Venus. Circle: light / dark / other. I counted: <span class=\"countbox\"></span>",
+     "Enceladus. Circle: light / dark / other. I counted: <span class=\"countbox\"></span>",
+     "Stretch, only if you want it: add the two counts <span class=\"countbox\"></span>. Which had more? Venus / Enceladus / same"
+    ]
+   },
+   {
+    "title": "Read and write fog",
+    "teach": "<p>Grown-up, name the pictures first. The cloud is fog. The drop is wet. The fire is hot. Hot matches the fire picture. It is not a word for how the world looks.</p>",
+    "sheets": [
+     "Draw a line from each word to its picture.<div class=\"match\"><div class=\"mcol\"><div class=\"mword\">fog</div><div class=\"mword\">wet</div><div class=\"mword\">hot</div></div><div class=\"mcol\"><div class=\"mpic\">🔥</div><div class=\"mpic\">🌫️</div><div class=\"mpic\">💧</div></div></div>",
+     "Circle every <b>it</b>: I see it. I like it.<br>Trace:<div class=\"trace\">I see it.</div>Write <b>fog</b>: <span class=\"writebox\"></span>"
+    ]
+   }
+  ],
+  "adult": "<p>Same Venus and Enceladus landings as Henry. Hot is only the phonics picture of a fire. Do not ask him to say the planet looks hot.</p><p>When he circles <b>it</b>, a capital or a small letter both count.</p>",
+  "parentKey": {
+   "assess": "Score both look circles, both counts, the word match, and writing fog. The add-and-compare line is optional. Other and same are acceptable answers.",
+   "items": [
+    {
+     "q": "1",
+     "a": "Light, dark, or other, plus his count."
+    },
+    {
+     "q": "2",
+     "a": "Light, dark, or other, plus his count."
+    },
+    {
+     "q": "3",
+     "a": "Optional. The sum of his counts, and Venus, Enceladus, or same to match those counts."
+    },
+    {
+     "q": "4",
+     "a": "fog to the cloud, wet to the drop, hot to the fire picture."
+    },
+    {
+     "q": "5",
+     "a": "Both <b>it</b> words circled. He traces and writes <b>fog</b>."
+    }
+   ]
+  }
+ }
+}
