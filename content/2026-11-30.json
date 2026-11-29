@@ -1,0 +1,151 @@
+{
+ "date": "2026-11-30",
+ "subject": "math",
+ "theme": "Ocean Explorers: Life in the Sea",
+ "henry": {
+  "title": "Fish, Crates, and a Number Rule",
+  "mission": "Solve 3 problems: a fraction of a fish school, crates of samples, and a number rule you can undo. Practice mission: numbers are made up.",
+  "done": "Problems 1, 2, and 3 are filled in, and your division work is in the box.",
+  "sheetNote": "Practice mission: numbers are made up.",
+  "words": [
+   [
+    "numerator",
+    "the top number of a fraction"
+   ],
+   [
+    "equivalent fractions",
+    "different fractions that name the same amount"
+   ],
+   [
+    "remainder",
+    "what is left after you make equal groups"
+   ],
+   [
+    "input",
+    "the number you start with"
+   ],
+   [
+    "output",
+    "the number that comes out of the rule"
+   ]
+  ],
+  "flow": [
+   {
+    "title": "🐟 Take a fraction of the fish",
+    "teach": "<p>A fraction of a group means that many equal parts. The bottom number tells how many equal parts. The top number tells how many of those parts you take.</p><p><b>Example, different numbers:</b> 2/5 of 40 shells. 40 ÷ 5 = 8 shells in one part. Two parts: 2 × 8 = 16. So 2/5 of 40 is 16. The fraction 16/40 simplifies when you divide the top and the bottom by 8: 16 ÷ 8 = 2 and 40 ÷ 8 = 5, so 16/40 = 2/5.</p><p><b>Example of same-amount fractions:</b> 2/4 simplifies when you divide the top and the bottom by 2. 2 ÷ 2 = 1 and 4 ÷ 2 = 2, so 2/4 = 1/2. They are equivalent.</p>",
+    "sheet": "<b>Part of a school.</b> A boat counts 96 fish. 3/8 of them are tagged.<br>a) 96 ÷ 8 = ______ fish in one eighth. Three eighths: 3 × ______ = ______ tagged fish.<br>b) The tagged fish are ______/96 of the school. Divide the top and the bottom of that fraction by 12. Simplest form: ______/______.<br>c) A different school says 6/16 of its fish are tagged. Simplify 6/16 the way the example simplified 2/4.<span class=\"work sub\"></span>Simplest form: ______/______. Is it the same as 3/8? yes / no"
+   },
+   {
+    "title": "📦 Pack the samples and use the leftover",
+    "teach": "<p>Make a multiples list, then divide. A remainder can mean two different things. Read the question to see which one it wants.</p><p><b>Example, different numbers:</b> 157 tags, and 12 tags fit on one card. List: 12, 24, 36 (that is 12 × 1, 2, 3).</p><pre>     13\n12)157\n   12\n    37\n    36\n     1</pre><p>12 fits into 15 one time (12). 15 − 12 = 3. Bring down 7 to make 37. 12 fits into 37 three times (36). 37 − 36 = 1. Answer: 13 full cards, remainder 1. Check: 12 × 13 + 1 = 157.</p><p>If you only count full cards, you have 13 cards and 1 tag left over. If the leftover tag must go on a card too, you bring 14 cards.</p>",
+    "sheet": "<b>Crates.</b> A boat is packing 1,247 water samples. Each crate holds 24 samples.<br>My 24 list (×1 through ×9): 24, 48, ___, ___, ___, ___, ___, ___, ___<br><span class=\"work tall\"></span>a) Full crates: ______ &nbsp; Samples left over: ______<br>b) The leftover samples must go in a crate too. Crates to bring: ______<br>c) Check: 24 × ____ + ____ = 1,247"
+   },
+   {
+    "title": "🔁 Find the rule and undo it",
+    "teach": "<p>An input goes in. An output comes out. Look for a multiply, then a plus or a minus that stays the same for every row.</p><p><b>Example, a different rule:</b> input 2 → output 7, input 4 → output 13, input 5 → output 16. Check: 2 × 3 + 1 = 7, 4 × 3 + 1 = 13, 5 × 3 + 1 = 16. The rule is ×3 then +1. The equation is output = 3 × input + 1.</p><p>Extend: input 6 → 6 × 3 + 1 = 19. Work backward from output 22: undo +1, so 22 − 1 = 21. Undo ×3, so 21 ÷ 3 = 7. The input is 7. Check: 3 × 7 + 1 = 22.</p>",
+    "sheet": "<b>The rule.</b> Each input uses one rule: multiply, then subtract.<br>input 2 → output 5<br>input 3 → output 9<br>input 5 → output 17<br>input 6 → output ______<br>My rule: × ______ then − ______<br>Equation: output = ______ × input − ______<br>When the output is 33, the input is ______. Undo steps:<span class=\"work mid\"></span>Check: ________________"
+   }
+  ],
+  "challenge": "<p><b>Extra, not required.</b> What is 5/6 of 84? Then use output = 4 × input − 3. If the output is 45, what is the input?</p>",
+  "adult": "<p>These counts are practice numbers, not a real boat log. Score problems 1, 2, and 3 only. The challenge is not part of the 15 minutes and is not scored. He should show the division, not only the final crates.</p>",
+  "parentKey": {
+   "assess": "Score problems 1, 2, and 3 only. A 5 means all three are correct and the division work is shown. A 4 is one slip. The challenge is not scored.",
+   "items": [
+    {
+     "q": "1",
+     "a": "a) 96 ÷ 8 = <b>12</b>. 3 × 12 = <b>36</b> tagged fish.<br>b) <b>36/96</b>. Divide by 12: 36 ÷ 12 = 3 and 96 ÷ 12 = 8, so <b>3/8</b>.<br>c) 6 ÷ 2 = 3 and 16 ÷ 2 = 8, so <b>3/8</b>. <b>Yes</b>, 6/16 is the same as 3/8."
+    },
+    {
+     "q": "2",
+     "a": "24 list: 24, 48, 72, 96, 120, 144, 168, 192, 216.<br>1,247 ÷ 24 = <b>51 remainder 23</b>. 24 × 5 = 120, and 124 − 120 = 4. Bring down 7 to make 47. 24 × 1 = 24. 47 − 24 = 23.<br>a) <b>51</b> full crates, <b>23</b> left over.<br>b) <b>52</b> crates to bring.<br>c) 24 × 51 + 23 = 1,224 + 23 = 1,247."
+    },
+    {
+     "q": "3",
+     "a": "input 6 → <b>21</b>, because 6 × 4 − 3 = 21.<br>Rule: <b>×4 then −3</b>. Equation: output = <b>4</b> × input − <b>3</b>.<br>Output 33: 33 + 3 = 36, and 36 ÷ 4 = <b>9</b>. Check: 4 × 9 − 3 = 33."
+    },
+    {
+     "q": "Challenge",
+     "a": "5/6 of 84: 84 ÷ 6 = 14, and 5 × 14 = <b>70</b>.<br>Output 45: 45 + 3 = 48, and 48 ÷ 4 = <b>12</b>."
+    }
+   ]
+  }
+ },
+ "frankie": {
+  "title": "Shell Numbers",
+  "mission": "Fill the teen numbers, add, take away, find the hiding fish, finish the pattern, and write fin.",
+  "done": "Problems 1 through 5 are done, the words are matched, you traced the sentence, and you wrote fin.",
+  "sheetNote": "",
+  "words": [],
+  "flow": [
+   {
+    "title": "🐚 Count, add, and take away",
+    "teach": "<p>Grown-up, read this aloud. He can hop on the number line with his finger.</p><p>Example for adding: 5 + 2. Start at 5, hop 2, land on 7.</p><p>Example for taking away: 5 − 2. Start at 5, hop back 2, land on 3.</p>",
+    "sheets": [
+     "Fill the missing numbers: 12, 13, <span class=\"countbox\"></span>, 15, <span class=\"countbox\"></span>, 17, 18, <span class=\"countbox\"></span>, 20.",
+     "6 fish swim by. 3 more come. 6 + 3 = <span class=\"countbox\"></span>.<div class=\"nums\">0 1 2 3 4 5 6 7 8 9 10 11 12</div>",
+     "8 shells. You give 2 away. 8 − 2 = <span class=\"countbox\"></span>."
+    ]
+   },
+   {
+    "title": "⭐ Find the hiding number and the pattern",
+    "teach": "<p>A number bond splits one whole into two parts. Example: 10 cookies. 4 are on a plate. 6 are in the tin, because 4 + 6 = 10.</p><p>A pattern repeats. Example: ▲ ▲ ● ▲ ▲ ● ▲ ▲ ___. The next one is ●.</p>",
+    "sheets": [
+     "There are 10 fish. You see 7. How many are hiding? <span class=\"countbox\"></span>",
+     "What comes next? 🐚 🐚 ⭐ 🐚 🐚 ⭐ 🐚 🐚 ____ Circle one: 🐚 &nbsp; ⭐"
+    ]
+   },
+   {
+    "title": "🔤 Read and write fin",
+    "teach": "<p>Grown-up, name the pictures first: a fish for fin, the sun, a bed.</p>",
+    "sheets": [
+     "Draw a line from each word to its picture.<div class=\"match\"><div class=\"mcol\"><div class=\"mword\">fin</div><div class=\"mword\">sun</div><div class=\"mword\">bed</div></div><div class=\"mcol\"><div class=\"mpic\">🛏️</div><div class=\"mpic\">🐟</div><div class=\"mpic\">☀️</div></div></div>Circle every <b>see</b>: I see a fin. I see the sun.",
+     "Trace:<div class=\"trace\">I see a fin.</div>Write <b>fin</b>: <span class=\"writebox\"></span>"
+    ]
+   },
+   {
+    "title": "Stretch, only if you want it",
+    "teach": "<p>The bigger number is the one you say later when you count. Example: 11 is more than 8.</p>",
+    "sheet": "Which is more? Circle: 14 &nbsp; 18"
+   }
+  ],
+  "challenge": "",
+  "adult": "<p>You read every word aloud. Coins or beans are optional counters. The number line is enough. Problem 8 is the stretch and is not scored. A capital or a small letter both count when he circles <b>see</b>.</p>",
+  "parentKey": {
+   "assess": "Score problems 1, 2, 3, 4, 5, 6, and writing fin in problem 7. Problem 8 is optional. A 5 means those required parts are done.",
+   "items": [
+    {
+     "q": "1",
+     "a": "14, 16, and 19. The row is 12, 13, 14, 15, 16, 17, 18, 19, 20."
+    },
+    {
+     "q": "2",
+     "a": "9. Start at 6 and hop 3."
+    },
+    {
+     "q": "3",
+     "a": "6. Start at 8 and hop back 2."
+    },
+    {
+     "q": "4",
+     "a": "3. Check: 7 + 3 = 10."
+    },
+    {
+     "q": "5",
+     "a": "The star. The pattern is two shells, then a star."
+    },
+    {
+     "q": "6",
+     "a": "fin to the fish, sun to the sun, bed to the bed. Both <b>see</b> words circled."
+    },
+    {
+     "q": "7",
+     "a": "He traces the sentence and writes <b>fin</b>."
+    },
+    {
+     "q": "8",
+     "a": "Optional. 18 is more than 14."
+    }
+   ]
+  }
+ }
+}

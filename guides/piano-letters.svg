@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" font-family="Arial" font-weight="bold">
+<rect width="520" height="250" fill="#fff"/>
+<text x="260" y="26" font-size="20" text-anchor="middle">White keys: find C, then walk right to G</text>
+<rect x="16" y="44" width="68" height="150" fill="#fff" stroke="#111" stroke-width="2"/><text x="50" y="178" font-size="26" text-anchor="middle">C</text>
+<rect x="84" y="44" width="68" height="150" fill="#fff" stroke="#111" stroke-width="2"/><text x="118" y="178" font-size="26" text-anchor="middle">D</text>
+<rect x="152" y="44" width="68" height="150" fill="#fff" stroke="#111" stroke-width="2"/><text x="186" y="178" font-size="26" text-anchor="middle">E</text>
+<rect x="220" y="44" width="68" height="150" fill="#fff" stroke="#111" stroke-width="2"/><text x="254" y="178" font-size="26" text-anchor="middle">F</text>
+<rect x="288" y="44" width="68" height="150" fill="#fff" stroke="#111" stroke-width="2"/><text x="322" y="178" font-size="26" text-anchor="middle">G</text>
+<rect x="356" y="44" width="68" height="150" fill="#f8fafc" stroke="#111" stroke-width="2"/><text x="390" y="178" font-size="22" text-anchor="middle" fill="#64748b">A</text>
+<rect x="424" y="44" width="68" height="150" fill="#f8fafc" stroke="#111" stroke-width="2"/><text x="458" y="178" font-size="22" text-anchor="middle" fill="#64748b">B</text>
+<rect x="62" y="44" width="36" height="92" fill="#111"/>
+<rect x="130" y="44" width="36" height="92" fill="#111"/>
+<rect x="266" y="44" width="36" height="92" fill="#111"/>
+<rect x="334" y="44" width="36" height="92" fill="#111"/>
+<rect x="402" y="44" width="36" height="92" fill="#111"/>
+<text x="260" y="214" font-size="15" text-anchor="middle">C is the white key just left of the two black keys.</text>
+<text x="260" y="236" font-size="15" text-anchor="middle">F is the white key just left of the three black keys. G is the next white key.</text>
+</svg>

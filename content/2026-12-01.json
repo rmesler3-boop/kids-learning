@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-01",
+ "subject": "science",
+ "theme": "Ocean Explorers: Life in the Sea",
+ "henry": {
+  "title": "Build an Ocean Food Web",
+  "mission": "Read how energy moves through an ocean food web, build the web with string, and write what you see when herring are removed.",
+  "done": "The web is built, and problems 1, 2, and 3 are written.",
+  "sheetNote": "",
+  "words": [
+   [
+    "producer",
+    "a living thing that makes its own food"
+   ],
+   [
+    "consumer",
+    "a living thing that gets food by eating"
+   ],
+   [
+    "food web",
+    "food chains joined together"
+   ],
+   [
+    "school",
+    "many fish swimming together"
+   ]
+  ],
+  "flow": [
+   {
+    "title": "☀️ Read where the energy starts",
+    "teach": "<p>A producer makes its own food. Phytoplankton are tiny living things that use sunlight to make food. Phytoplankton are the producers in this web.</p><p>A consumer eats. It cannot make its own food. In this web, zooplankton eat phytoplankton, so zooplankton are consumers.</p><p>Energy in this web starts with sunlight. The arrows point to the eater, the living thing that gets the energy.</p><p>A school is many fish swimming together. Herring swim in a school. A school makes it harder for a hunter to pick out one fish.</p><p>This is a small web. Real animals can eat other foods too. Answer about this web.</p>",
+    "sheet": "a) The producers in this web are ________.<br>b) Zooplankton are consumers because they eat ________.<br>c) Energy in this web starts with ________.<br>d) Herring swim in a ________. That makes it harder for a hunter to pick out ________."
+   },
+   {
+    "title": "🧵 Build the web",
+    "teach": "<p>Look at the example in problem 2. The arrow points to the eater. Seaweed is the producer. The urchin eats seaweed. The otter eats the urchin. If the urchin is removed, the otter loses that food. Your cards are different.</p><p>Tie one string for each eats-line. Point the string toward the eater. Put phytoplankton lowest and the orca highest.</p>",
+    "sheet": "Example picture. Arrows point to the eater, from left to right.<img src=\"guides/foodweb-example.svg\" alt=\"Example food chain. Arrows point right, toward the eater: sunlight, seaweed, sea urchin, sea otter.\" style=\"max-width:100%;height:auto\"><b>Your six cards:</b> Phytoplankton, Zooplankton, Herring, Cod, Seal, Orca.<br>Tie these lines:<br>1. Zooplankton eats phytoplankton.<br>2. Herring eats zooplankton.<br>3. Cod eats herring.<br>4. Seal eats herring.<br>5. Seal eats cod.<br>6. Orca eats the seal.<br>Before you remove any card, count the strings that touch the seal. Number: ______"
+   },
+   {
+    "title": "🐟 Take the herring away",
+    "teach": "<p>Lift the herring card off the table. Leave every other string tied. For each question, look at the two cards it names and see if a string still joins them.</p>",
+    "sheet": "The herring card is off the table.<br>a) Are the herring card and the cod card still tied together? yes / no<br>b) Are the cod card and the seal card still tied together? yes / no<br>c) The seal eats herring, and the seal eats cod. Which of those two foods is still on the table? ________"
+   }
+  ],
+  "challenge": "<p><b>Extra, not required.</b> Put every card back. Write one path from the orca back to sunlight. Use the strings you tied.</p>",
+  "adult": "<p><b>Setup, before his 15 minutes:</b> tear or cut 6 paper scraps and write the six names. He ties and answers. Yarn, string, shoelaces, or torn paper strips all work. A bit of tape can mark the eater end.</p><p>This web is a small model. Atlantic herring do eat zooplankton. Cod do eat herring. Harbor seals eat herring and cod. Some orcas eat seals, and some orcas eat fish instead. This web shows a seal-eating orca. Do not grade him for naming other real foods.</p><p>NOAA's food-web page is the overview. One NOAA plankton page calls phytoplankton plants. This lesson does not. Phytoplankton are tiny living things that use sunlight; many are not plants.</p><p>Optional, after he finishes: <a href=\"https://www.noaa.gov/education/resource-collections/marine-life/aquatic-food-webs\">NOAA aquatic food webs</a>. Read the producer and consumer part. <a href=\"https://oceanservice.noaa.gov/facts/plankton.html\">NOAA: What are plankton?</a></p>",
+  "parentKey": {
+   "assess": "Score problems 1, 2, and 3. The web must be built, or the answers must match the six lines if string was impossible. Do not score extra foods he knows from outside the web. The challenge is not scored.",
+   "items": [
+    {
+     "q": "1",
+     "a": "a) <b>phytoplankton</b>.<br>b) <b>phytoplankton</b>.<br>c) <b>sunlight</b>.<br>d) a <b>school</b>; <b>one fish</b>."
+    },
+    {
+     "q": "2",
+     "a": "<b>3</b> strings touch the seal: herring, cod, and orca."
+    },
+    {
+     "q": "3",
+     "a": "a) <b>no</b>.<br>b) <b>yes</b>.<br>c) <b>cod</b>. Herring is the card that was lifted off."
+    },
+    {
+     "q": "Challenge",
+     "a": "Either path that follows his strings: orca → seal → cod → herring → zooplankton → phytoplankton → sunlight, or orca → seal → herring → zooplankton → phytoplankton → sunlight. Sunlight and phytoplankton must be on the path."
+    }
+   ]
+  }
+ },
+ "frankie": {
+  "title": "Fins or Legs",
+  "mission": "Sort five sea animals into fins and legs, count each pile, match the words, and write leg.",
+  "done": "Both counts are written, you circled which pile has more, the words are matched, and you wrote leg.",
+  "sheetNote": "",
+  "words": [],
+  "flow": [
+   {
+    "title": "🐠 Sort fins and legs",
+    "teach": "<p>Grown-up, read this aloud. A fish has fins. A shark is a fish, so a shark has fins. A crab has legs. A shrimp has legs too.</p><p>Put a coin, bean, or button on each animal. Slide the fin animals to one side and the leg animals to the other. Then count.</p>",
+    "sheets": [
+     "A fish has fins. A shark is a fish. A crab has legs. A shrimp has legs.<br><img src=\"guides/sort-animals.svg\" alt=\"Five animals: orange fish, long gray shark, blue fish, red crab, and pink shrimp.\" style=\"max-width:100%;height:auto\"><br>Fins: <span class=\"countbox\"></span> Legs: <span class=\"countbox\"></span>",
+     "Which pile has more? Circle: fins &nbsp; legs &nbsp; same"
+    ]
+   },
+   {
+    "title": "🔤 Read and write leg",
+    "teach": "<p>Grown-up, name the pictures first: a leg, a spider web, a pin.</p>",
+    "sheets": [
+     "Draw a line from each word to its picture.<div class=\"match\"><div class=\"mcol\"><div class=\"mword\">leg</div><div class=\"mword\">web</div><div class=\"mword\">pin</div></div><div class=\"mcol\"><div class=\"mpic\">📌</div><div class=\"mpic\">🦵</div><div class=\"mpic\">🕸️</div></div></div>",
+     "Circle every <b>can</b>: A fish can swim. I can hop.<br>Trace:<div class=\"trace\">A fish can swim.</div>Write <b>leg</b>: <span class=\"writebox\"></span>"
+    ]
+   },
+   {
+    "title": "Stretch, only if you want it",
+    "teach": "<p>Add the two piles. Example: 1 + 1 = 2.</p>",
+    "sheet": "Fins plus legs: <span class=\"countbox\"></span>"
+   }
+  ],
+  "challenge": "",
+  "adult": "<p>You read aloud. Five coins, beans, or buttons are enough. If you have none, he points and you make a tally. Problem 5 is optional. Both boys can use the same table. His sort is not Henry's food web.</p><p>A shark is a fish. A dolphin is not in this sort, because a dolphin's flippers are not the fins in this lesson.</p>",
+  "parentKey": {
+   "assess": "Score the two counts, the more-circle, the word match, and writing leg. The stretch sum is not scored.",
+   "items": [
+    {
+     "q": "1",
+     "a": "Fins <b>3</b> (orange fish, shark, blue fish). Legs <b>2</b> (crab, shrimp)."
+    },
+    {
+     "q": "2",
+     "a": "<b>fins</b>."
+    },
+    {
+     "q": "3",
+     "a": "leg to the leg, web to the web, pin to the pin."
+    },
+    {
+     "q": "4",
+     "a": "Both <b>can</b> words circled. He traces the sentence and writes <b>leg</b>."
+    },
+    {
+     "q": "5",
+     "a": "Optional. 5."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-03",
+ "subject": "art/music",
+ "theme": "Ocean Explorers: Life in the Sea",
+ "henry": {
+  "title": "Steady Beat: Piano and a G Chord",
+  "mission": "Play the first two lines of Row, Row, Row Your Boat on the piano, then strum a steady C and G on the ukulele.",
+  "done": "You played both piano lines, strummed C then G four times each, and problems 1 through 4 are answered.",
+  "sheetNote": "",
+  "words": [
+   [
+    "shanty",
+    "a sailors' work song"
+   ],
+   [
+    "beat",
+    "a steady pulse you can clap"
+   ],
+   [
+    "chord",
+    "more than one note at the same time"
+   ],
+   [
+    "open string",
+    "a string you play without pressing a fret"
+   ]
+  ],
+  "flow": [
+   {
+    "title": "⚓ Read what a shanty is",
+    "teach": "<p>A sea shanty is a work song. Sailors sang shanties together so they could pull on the same beat. A beat is a steady pulse, like a clock.</p><p>Row, Row, Row Your Boat is a boat song you can play today. It is a round, which means singers can start the same tune at different times. It is not itself a shanty. You will use its tune, and you will keep a steady beat the way shanty singers did.</p>",
+    "sheet": "A sea shanty is a ________ song. Sailors used it to stay on the same ________."
+   },
+   {
+    "title": "🎹 Play two lines on the piano",
+    "teach": "<p>Find C: the white key just to the left of the two black keys. Walk right for D, E, F, and G. F is the white key just to the left of the three black keys. G is the next white key.</p><p>Play the letters in order. Line 2 starts on the same E that ended line 1.</p>",
+    "sheet": "Use both pictures.<img src=\"guides/piano-letters.svg\" alt=\"Piano keys C D E F G. C is just left of the two black keys.\" style=\"max-width:100%;height:auto\"><img src=\"guides/row-boat-notes.svg\" alt=\"Line 1: C C C D E. Line 2: E D E F G.\" style=\"max-width:100%;height:auto\">Line 1: C C C D ______<br>Line 2: E D E F ______"
+   },
+   {
+    "title": "🎸 Make a G chord and strum four",
+    "teach": "<p>You already know F. On that chord, finger 1 is the pointer and finger 2 is the middle finger. The G picture uses the same numbers. Finger 3 is the ring finger. O means that string stays open. You do not press it.</p><p>Count 1 2 3 4 out loud. Strum down, toward the floor, once on each number. Do four strums on C, then four strums on G. The beat stays even. The words do not need to land on every strum.</p>",
+    "sheets": [
+     "Read the G picture. Finger 1 is the pointer, 2 is the middle finger, and 3 is the ring finger. No dot means that string stays open.<img src=\"guides/uke-g-chord.svg\" alt=\"G chord: pointer on C fret 2, middle on A fret 2, ring on E fret 3, G string open.\" style=\"max-width:100%;height:auto\">a) Pointer finger (1) on the ______ string, fret 2.<br>b) Middle finger (2) on the ______ string, fret 2.<br>c) Ring finger (3) on the ______ string, fret 3.<br>d) Which string has no finger dot? ______.",
+     "I played both piano lines, then strummed four on C and four on G. Circle: yes / not yet"
+    ]
+   }
+  ],
+  "challenge": "<p><b>Extra, not required.</b> Play the two piano lines again, faster or slower. If a guitar is out, pluck one open guitar string and one open ukulele string. Which sounds lower?</p>",
+  "adult": "<p>The cello has a broken string. Leave it in the case. Do not hand it to either boy. A guitar is only for the optional challenge.</p><p>He is a beginner. An honest try at both piano lines and at changing from C to G is a full music score, together with problems 1 through 3. Problem 4 is his own yes. If the G shape will not hold yet, score the try and the written fingering. Do not require a performance.</p><p>Row, Row, Row Your Boat can sit on a C chord the whole way. The C-then-G strum is practice for changing chords on a steady beat. Do not mark him wrong for a different real harmony.</p><p>Both boys can share the piano and the ukulele. Pause the timer while you hand the instrument over. That pause is not part of the 15 minutes.</p>",
+  "parentKey": {
+   "assess": "Score a real try at both piano lines, a real try at four strums on C and four on G, and correct answers on problems 1, 2, and 3. Problem 4 is yes if he tried. The challenge is not scored.",
+   "items": [
+    {
+     "q": "1",
+     "a": "A <b>work</b> song. The same <b>beat</b>."
+    },
+    {
+     "q": "2",
+     "a": "Line 1 ends on <b>E</b>. Line 2 ends on <b>G</b>."
+    },
+    {
+     "q": "3",
+     "a": "a) <b>C</b> string, fret 2.<br>b) <b>A</b> string, fret 2.<br>c) <b>E</b> string, fret 3.<br>d) The open string is <b>G</b>."
+    },
+    {
+     "q": "4",
+     "a": "Yes, if he tried the piano lines and the strum. Not yet means finish the playing before a 5."
+    },
+    {
+     "q": "Challenge",
+     "a": "Any real change in speed. A guitar's low open string usually sounds lower than a ukulele string. Accept the comparison he can defend."
+    }
+   ]
+  }
+ },
+ "frankie": {
+  "title": "Four Beats on the Boat Song",
+  "mission": "Clap and add a steady beat, play line 1 on the piano with help, strum four times, and write tap.",
+  "done": "Problems 1 through 5 are done, including both yes circles, and you wrote tap.",
+  "sheetNote": "",
+  "words": [],
+  "flow": [
+   {
+    "title": "👏 Clap four and four",
+    "teach": "<p>Grown-up, read this aloud. Clap a steady beat with him: 1 2 3 4, then 1 2 3 4 again.</p><p>Example: 2 + 2 = 4.</p>",
+    "sheet": "4 beats and 4 more beats. 4 + 4 = <span class=\"countbox\"></span>."
+   },
+   {
+    "title": "🎹 Press line 1",
+    "teach": "<p>Put a finger on C, the white key just left of the two black keys. He presses the letters you point to: C, C, C, D, E. Sing \"Row, row, row your boat.\"</p><p><img src=\"guides/piano-letters.svg\" alt=\"Piano keys labeled C D E F G.\" style=\"max-width:100%;height:auto\"></p>",
+    "sheet": "C is the white key just left of the two black keys.<img src=\"guides/row-boat-notes.svg\" alt=\"Line 1 notes C C C D E. Line 2 notes E D E F G.\" style=\"max-width:100%;height:auto\">Line 1 ends with the letter <span class=\"countbox\"></span>.<br>I pressed C C C D E. Circle: yes / not yet"
+   },
+   {
+    "title": "🎸 Strum four times",
+    "teach": "<p>He strums down four times while you count 1 2 3 4. You may hold the ukulele neck. He does not have to press a chord. The beat is his job.</p>",
+    "sheet": "I strummed four steady downs. Circle: yes / not yet"
+   },
+   {
+    "title": "🔤 Read and write tap",
+    "teach": "<p>Grown-up, name the pictures first: a drum for tap, a cup, a nut.</p>",
+    "sheets": [
+     "Draw a line from each word to its picture.<div class=\"match\"><div class=\"mcol\"><div class=\"mword\">tap</div><div class=\"mword\">cup</div><div class=\"mword\">nut</div></div><div class=\"mcol\"><div class=\"mpic\">🥜</div><div class=\"mpic\">🥁</div><div class=\"mpic\">☕</div></div></div>",
+     "Circle every <b>my</b>: I tap my hand. I tap my knee.<br>Trace:<div class=\"trace\">I tap my hand.</div>Write <b>tap</b>: <span class=\"writebox\"></span>"
+    ]
+   },
+   {
+    "title": "Stretch, only if you want it",
+    "teach": "<p>Line 2 of the picture is E D E F G. Example of a last letter: C C ends with C.</p>",
+    "sheet": "Line 2 ends with the letter <span class=\"countbox\"></span>."
+   }
+  ],
+  "challenge": "",
+  "adult": "<p>You hold the ukulele if he needs it. He strums. He does not need the G chord. The cello stays in the case. A guitar is Henry's extra only.</p><p>Problem 8 is optional. Circle yes only if he really pressed the five keys and strummed four times. An honest try is enough.</p>",
+  "parentKey": {
+   "assess": "Score problems 1 through 5, including both yes circles if he tried the playing. Problem 6 is optional.",
+   "items": [
+    {
+     "q": "1",
+     "a": "8."
+    },
+    {
+     "q": "2",
+     "a": "E. Yes, if he pressed C C C D E."
+    },
+    {
+     "q": "3",
+     "a": "Yes, if he strummed four steady downs."
+    },
+    {
+     "q": "4",
+     "a": "tap to the drum, cup to the cup, nut to the nut."
+    },
+    {
+     "q": "5",
+     "a": "Both <b>my</b> words circled. He traces the sentence and writes <b>tap</b>."
+    },
+    {
+     "q": "6",
+     "a": "Optional. G."
+    }
+   ]
+  }
+ }
+}

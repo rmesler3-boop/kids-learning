@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-02",
+ "subject": "history",
+ "theme": "Ocean Explorers: Life in the Sea",
+ "henry": {
+  "title": "Stars, a Ship, and a Deep Dive",
+  "mission": "Use the reading to name three wayfinding clues, put three ocean events in order, and subtract the years.",
+  "done": "Problems 1, 2, and 3 are filled in, and the subtraction work is in the box.",
+  "sheetNote": "",
+  "words": [
+   [
+    "wayfinding",
+    "finding your way on the ocean without a compass or GPS"
+   ],
+   [
+    "swell",
+    "a long wave pattern that keeps a steady direction"
+   ],
+   [
+    "expedition",
+    "a trip made to study something"
+   ],
+   [
+    "bathyscaphe",
+    "a deep-diving craft"
+   ],
+   [
+    "trench",
+    "a very deep place in the ocean floor"
+   ]
+  ],
+  "flow": [
+   {
+    "title": "⭐ Read the three clues",
+    "teach": "<p>Pacific island navigators, including Polynesian voyagers, crossed the ocean without a compass. At night they watched where stars rise and set. That gave them a direction.</p><p>They also used swells. A swell is a long wave pattern that keeps a steady direction. A bird that flies out to eat, then back toward land, can show where an island is.</p>",
+    "sheet": "Three clues.<img src=\"guides/wayfinding-clues.svg\" alt=\"Three clues: a star, a swell, and a bird.\" style=\"max-width:100%;height:auto\">a) Stars show a ________ at night.<br>b) A swell is a long ________ pattern.<br>c) A bird flying back can show where ________ is."
+   },
+   {
+    "title": "🚢 Order the Challenger years",
+    "teach": "<p>HMS Challenger was a British ship on an expedition to study the ocean. It left Portsmouth, England, on December 21, 1872. It returned on May 24, 1876.</p><p><b>Example of subtracting years, with different years:</b> 1900 − 1872 = 28. Line the years up and subtract. Your problem uses other years.</p>",
+    "sheet": "Put these in order, earliest first.<br>A. Trieste reaches the bottom (1960)<br>B. Challenger leaves Portsmouth (1872)<br>C. Challenger returns (1876)<br>1st ______ 2nd ______ 3rd ______<br>Years from the return to the dive. Show the subtraction.<span class=\"work sub\"></span>1960 − 1876 = ______"
+   },
+   {
+    "title": "🤿 Name the craft that reached the bottom",
+    "teach": "<p>The deepest known place in the ocean is the Challenger Deep, in the Mariana Trench. It is named for the ship HMS Challenger. The ship studied the ocean. It did not carry people to that bottom.</p><p>On January 23, 1960, Jacques Piccard and Don Walsh rode a bathyscaphe called Trieste to the bottom. They were the first people to get there. A bathyscaphe is a deep-diving craft.</p>",
+    "sheet": "a) The two people who rode to the bottom were ________ and ________.<br>b) The craft that carried them was ________.<br>c) The year of that dive was ________."
+   }
+  ],
+  "challenge": "<p><b>Extra, not required.</b> 1960 − 1872 = ? That is the gap from the year Challenger left to the year Trieste dove.</p>",
+  "adult": "<p>Score problems 1, 2, and 3 only. The lesson asks for 1960 − 1876, which is 84. It does not ask how many years, months, and days the ship was away. That span is 3 years, 5 months, and 3 days, from December 21, 1872, to May 24, 1876. Some pages use December 7, 1872, which is the earlier departure from Sheerness, before Portsmouth. This lesson uses the Portsmouth date.</p><p>Do not grade a depth in feet or meters. Published corrected depths for the 1960 dive disagree with each other, often near 10,910 meters or 35,797 feet. One Navy page prints 35,814 feet. The lesson asks no depth number.</p><p>The Woods Hole Polynesian page supports stars, waves, and birds. Do not use its settlement dates or its stick-chart sentence. Stick charts are from the Marshall Islands. This lesson does not teach them.</p><p><a href=\"https://divediscover.whoi.edu/history-of-oceanography/polynesian-seafarers/\">WHOI: Polynesian seafarers</a>. Use the star, wave, and bird paragraph. <a href=\"https://divediscover.whoi.edu/history-of-oceanography/the-challenger-expedition/\">WHOI: Challenger expedition</a>. <a href=\"https://en.wikipedia.org/wiki/Bathyscaphe_Trieste\">Wikipedia: Trieste</a>. Read the Mariana Trench dive section for the date and the two men.</p>",
+  "parentKey": {
+   "assess": "Score problems 1, 2, and 3. The subtraction must be shown. The challenge is not scored. Do not require a depth.",
+   "items": [
+    {
+     "q": "1",
+     "a": "a) a <b>direction</b>.<br>b) <b>wave</b>.<br>c) an <b>island</b> or <b>land</b>."
+    },
+    {
+     "q": "2",
+     "a": "Order: <b>B</b> 1872, <b>C</b> 1876, <b>A</b> 1960.<br>1960 − 1876 = <b>84</b>."
+    },
+    {
+     "q": "3",
+     "a": "a) <b>Jacques Piccard</b> and <b>Don Walsh</b>, either order.<br>b) <b>Trieste</b>.<br>c) <b>1960</b>."
+    },
+    {
+     "q": "Challenge",
+     "a": "1960 − 1872 = <b>88</b>."
+    }
+   ]
+  }
+ },
+ "frankie": {
+  "title": "Star, Swell, Bird",
+  "mission": "Number the three clues in story order, add the birds, match the words, and write map.",
+  "done": "The three clues are numbered, the bird add is done, you circled the bigger number, the words are matched, and you wrote map.",
+  "sheetNote": "",
+  "words": [],
+  "flow": [
+   {
+    "title": "🌊 Act out the three clues",
+    "teach": "<p>Grown-up, read this aloud. First the sailors watched a star. Next they felt the swell, a long steady wave. Then a bird flew back toward land.</p><p>Sway side to side one time for the star, one time for the swell, and one time for the bird. Then number the pictures.</p>",
+    "sheet": "Number these clues.<img src=\"guides/wayfinding-clues.svg\" alt=\"A star, a swell, and a bird, in story order from left to right.\" style=\"max-width:100%;height:auto\">The words below are not in story order. Write 1, 2, or 3.<br>bird <span class=\"countbox\"></span> star <span class=\"countbox\"></span> swell <span class=\"countbox\"></span>"
+   },
+   {
+    "title": "🐦 Add the birds",
+    "teach": "<p>Example: 2 birds, then 1 more, makes 3.</p><p>The bigger number is the one you say later. Example: 11 is more than 8.</p>",
+    "sheets": [
+     "A sailor sees 4 birds, then 3 more. 4 + 3 = <span class=\"countbox\"></span>.",
+     "Which is more? Circle: 9 &nbsp; 14"
+    ]
+   },
+   {
+    "title": "🔤 Read and write map",
+    "teach": "<p>Grown-up, name the pictures first: a map, a log, a bug.</p>",
+    "sheets": [
+     "Draw a line from each word to its picture.<div class=\"match\"><div class=\"mcol\"><div class=\"mword\">map</div><div class=\"mword\">log</div><div class=\"mword\">bug</div></div><div class=\"mcol\"><div class=\"mpic\">🐛</div><div class=\"mpic\">🗺️</div><div class=\"mpic\">🪵</div></div></div>",
+     "Circle every <b>go</b>: We go far. I go.<br>Trace:<div class=\"trace\">We go far.</div>Write <b>map</b>: <span class=\"writebox\"></span>"
+    ]
+   },
+   {
+    "title": "Stretch, only if you want it",
+    "teach": "<p>The first two digits of 1872 are 18. The first two digits of 1960 are 19. 18 comes before 19, so 1872 happened first. Example: 18 comes before 19.</p>",
+    "sheet": "Circle the earlier trip: Challenger 1872 &nbsp; Trieste 1960"
+   }
+  ],
+  "challenge": "",
+  "adult": "<p>You read aloud. The sway is the movement, not a separate score. Problem 6 is the stretch. He does not need string, a map, or the ship. Henry's reading has the same three clues if you want one read-aloud for both.</p>",
+  "parentKey": {
+   "assess": "Score the order numbers, 4 + 3, the compare, the word match, and writing map. The year circle is optional.",
+   "items": [
+    {
+     "q": "1",
+     "a": "bird <b>3</b>, star <b>1</b>, swell <b>2</b>."
+    },
+    {
+     "q": "2",
+     "a": "7."
+    },
+    {
+     "q": "3",
+     "a": "14 is more than 9."
+    },
+    {
+     "q": "4",
+     "a": "map to the map, log to the log, bug to the bug."
+    },
+    {
+     "q": "5",
+     "a": "Both <b>go</b> words circled. He traces the sentence and writes <b>map</b>."
+    },
+    {
+     "q": "6",
+     "a": "Optional. Challenger 1872."
+    }
+   ]
+  }
+ }
+}

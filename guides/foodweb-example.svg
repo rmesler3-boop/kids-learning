@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" font-family="Arial" font-weight="bold">
+<rect width="760" height="230" fill="#fff"/>
+<text x="380" y="24" font-size="18" text-anchor="middle">Example web, not your cards. The arrow points to the eater.</text>
+<rect x="8" y="40" width="150" height="70" rx="8" fill="#fef9c3" stroke="#111" stroke-width="3"/>
+<text x="83" y="82" font-size="18" text-anchor="middle">Sunlight</text>
+<polygon points="186,75 166,63 166,87" fill="#111"/>
+<rect x="194" y="40" width="150" height="70" rx="8" fill="#dcfce7" stroke="#111" stroke-width="3"/>
+<text x="269" y="70" font-size="18" text-anchor="middle">Seaweed</text>
+<text x="269" y="92" font-size="13" text-anchor="middle">producer</text>
+<polygon points="372,75 352,63 352,87" fill="#111"/>
+<rect x="380" y="40" width="160" height="70" rx="8" fill="#e0f2fe" stroke="#111" stroke-width="3"/>
+<text x="460" y="82" font-size="18" text-anchor="middle">Sea urchin</text>
+<polygon points="568,75 548,63 548,87" fill="#111"/>
+<rect x="576" y="40" width="170" height="70" rx="8" fill="#ffedd5" stroke="#111" stroke-width="3"/>
+<text x="661" y="82" font-size="18" text-anchor="middle">Sea otter</text>
+<text x="380" y="150" font-size="16" text-anchor="middle">Seaweed makes food from sunlight. The urchin eats seaweed. The otter eats the urchin.</text>
+<text x="380" y="178" font-size="16" text-anchor="middle">Take the urchin away, and the otter loses that food.</text>
+<text x="380" y="210" font-size="15" text-anchor="middle">Your web uses different living things.</text>
+</svg>
