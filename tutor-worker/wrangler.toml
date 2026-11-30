@@ -1,0 +1,19 @@
+name = "henry-hint-tutor"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[vars]
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+ALLOWED_ORIGIN = "https://rmesler3-boop.github.io"
+DAILY_LIMIT = "40"
+
+# GEMINI_API_KEY is not a var. Set it with: npx wrangler secret put GEMINI_API_KEY
+# Never put the key in this file.
+
+# Optional stronger per-IP daily cap. Without this, each running Worker copy
+# keeps its own simple counter. Create a namespace, then uncomment and paste the id:
+# npx wrangler kv namespace create TUTOR_LIMITS
+# [[kv_namespaces]]
+# binding = "TUTOR_LIMITS"
+# id = "PASTE_KV_NAMESPACE_ID"
