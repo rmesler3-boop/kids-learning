@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 200" font-family="Arial" font-weight="bold">
+<rect width="700" height="200" fill="#fff"/>
+<text x="350" y="24" font-size="18" text-anchor="middle">Five animals to sort</text>
+<g>
+<ellipse cx="70" cy="100" rx="48" ry="24" fill="#fb923c" stroke="#111" stroke-width="3"/>
+<polygon points="22,100 2,82 2,118" fill="#fb923c" stroke="#111" stroke-width="3"/>
+<polygon points="70,76 84,54 98,76" fill="#fdba74" stroke="#111" stroke-width="3"/>
+<circle cx="98" cy="94" r="3" fill="#111"/>
+<text x="70" y="168" font-size="14" text-anchor="middle">orange fish</text>
+</g>
+<g>
+<ellipse cx="210" cy="102" rx="58" ry="20" fill="#94a3b8" stroke="#111" stroke-width="3"/>
+<polygon points="152,102 128,84 128,120" fill="#94a3b8" stroke="#111" stroke-width="3"/>
+<polygon points="196,82 214,48 228,82" fill="#64748b" stroke="#111" stroke-width="3"/>
+<circle cx="246" cy="96" r="3" fill="#111"/>
+<text x="210" y="168" font-size="14" text-anchor="middle">long gray shark</text>
+</g>
+<g>
+<ellipse cx="350" cy="104" rx="44" ry="26" fill="#38bdf8" stroke="#111" stroke-width="3"/>
+<polygon points="306,104 286,86 286,122" fill="#38bdf8" stroke="#111" stroke-width="3"/>
+<polygon points="348,78 362,56 378,78" fill="#7dd3fc" stroke="#111" stroke-width="3"/>
+<circle cx="376" cy="98" r="3" fill="#111"/>
+<text x="350" y="168" font-size="14" text-anchor="middle">blue fish</text>
+</g>
+<g>
+<ellipse cx="490" cy="100" rx="28" ry="22" fill="#ef4444" stroke="#111" stroke-width="3"/>
+<circle cx="506" cy="94" r="3" fill="#111"/>
+<g stroke="#111" stroke-width="3" fill="none">
+<line x1="468" y1="108" x2="452" y2="132"/><line x1="480" y1="114" x2="468" y2="138"/>
+<line x1="490" y1="120" x2="490" y2="144"/><line x1="502" y1="114" x2="514" y2="138"/>
+<line x1="512" y1="108" x2="528" y2="132"/>
+</g>
+<text x="490" y="168" font-size="14" text-anchor="middle">red crab</text>
+</g>
+<g>
+<ellipse cx="620" cy="108" rx="36" ry="16" fill="#f9a8d4" stroke="#111" stroke-width="3" transform="rotate(-18 620 108)"/>
+<circle cx="642" cy="96" r="3" fill="#111"/>
+<g stroke="#111" stroke-width="3">
+<line x1="600" y1="112" x2="590" y2="132"/><line x1="612" y1="116" x2="606" y2="136"/>
+<line x1="624" y1="116" x2="622" y2="136"/>
+</g>
+<text x="620" y="168" font-size="14" text-anchor="middle">pink shrimp</text>
+</g>
+</svg>

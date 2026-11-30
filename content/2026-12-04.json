@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-04",
+ "subject": "language arts",
+ "theme": "Ocean Explorers: Life in the Sea",
+ "henry": {
+  "title": "Four Sentences on a Giant Octopus",
+  "mission": "Read about the giant Pacific octopus, answer from that reading, and write 4 sentences a reader can learn from.",
+  "done": "Problems 1 and 2 are filled in, and 4 sentences are written in the box.",
+  "sheetNote": "",
+  "words": [
+   [
+    "informational",
+    "writing that teaches facts"
+   ],
+   [
+    "adjective",
+    "a word that describes"
+   ],
+   [
+    "invertebrate",
+    "an animal with no backbone"
+   ],
+   [
+    "simile",
+    "a comparison that uses like or as"
+   ]
+  ],
+  "flow": [
+   {
+    "title": "🐙 Read the arms and the bones",
+    "teach": "<p>The giant Pacific octopus is an ocean animal with eight arms and no bones. An animal with no backbone is an invertebrate. An octopus is an invertebrate.</p><p>Its eight arms are arms, not tentacles. Squid have tentacles. An octopus does not.</p>",
+    "sheet": "a) The giant Pacific octopus has ________ arms.<br>b) It has no ________.<br>c) Invertebrate means an animal with no ________."
+   },
+   {
+    "title": "🦀 Read the food and the ink",
+    "teach": "<p>The giant Pacific octopus can change its skin color to hide. It can also shoot out a cloud of dark ink. The dark cloud hides the octopus while it swims away.</p><p>It eats crabs and clams.</p>",
+    "sheet": "a) Two foods it eats are ________ and ________.<br>b) The reading calls the ink cloud ________.<br>c) The ink cloud helps the octopus ________ while it swims away."
+   },
+   {
+    "title": "✍️ Write four sentences",
+    "teach": "<p>Informational writing teaches facts. An adjective describes. A simile compares with <b>like</b> or <b>as</b>.</p><p><b>Example, about a goldfish, not an octopus:</b> A goldfish has fins and a tail. Its scales look shiny. It eats fish flakes. Its tail moves like a fan. Shiny is an adjective. Like a fan is a simile.</p><p>Write four sentences about the giant Pacific octopus. Use your answers from problems 1 and 2. You may use the adjective dark.</p>",
+    "sheet": "Write all four sentences in the box.<br>1. Tell the number of arms and that it has no bones.<br>2. Use an adjective to describe the ink or the skin.<br>3. Tell one food it eats.<br>4. Write a simile with like or as.<span class=\"work tall\"></span>"
+   }
+  ],
+  "challenge": "<p><b>Extra, not required.</b> Write a fifth sentence that tells what invertebrate means, in your own words.</p>",
+  "adult": "<p>The reading is about the giant Pacific octopus, not every octopus. Monterey Bay Aquarium is the source for eight arms, no bones, color change, the ink cloud, and a diet of crabs and clams. The aquarium also says this animal is a boneless invertebrate related to clams, and that its shell is reduced to two small internal plates plus a beak. This lesson does not ask about the plates or the beak, so \"no bones\" stays exact.</p><p>Score problems 1, 2, and 3. Sentence 4 needs like or as. Any comparison is fine. Do not require the word tentacle. The challenge is not scored.</p><p>After he writes: <a href=\"https://www.montereybayaquarium.org/animals/animals-a-to-z/giant-pacific-octopus\">Monterey Bay Aquarium: giant Pacific octopus</a>. Check arms, ink, and diet if you want the source page.</p>",
+  "parentKey": {
+   "assess": "Score problems 1, 2, and 3. A 5 means the facts match the reading and all 4 sentences are there, with an adjective in sentence 2 and like or as in sentence 4. The challenge is not scored.",
+   "items": [
+    {
+     "q": "1",
+     "a": "a) <b>eight</b> or <b>8</b>.<br>b) <b>bones</b>.<br>c) <b>backbone</b>."
+    },
+    {
+     "q": "2",
+     "a": "a) <b>crabs</b> and <b>clams</b>, either order.<br>b) <b>dark</b>.<br>c) <b>hide</b>. Swim away alone is incomplete, because the sentence already says while it swims away. Hide is the answer."
+    },
+    {
+     "q": "3",
+     "a": "Four sentences. 1 names eight arms and no bones. 2 uses an adjective such as dark. 3 names crabs or clams. 4 uses like or as. Sample: The giant Pacific octopus has eight arms and no bones. Its ink cloud looks dark. It eats crabs. Its arms move like ribbons."
+    },
+    {
+     "q": "Challenge",
+     "a": "Any sentence that means an animal with no backbone."
+    }
+   ]
+  }
+ },
+ "frankie": {
+  "title": "Eight Arms",
+  "mission": "Listen to the octopus facts, write 8, draw the octopus with 8 arms, match the words, and write big.",
+  "done": "You wrote 8, you drew an octopus with 8 arms, the words are matched, and you wrote big.",
+  "sheetNote": "",
+  "words": [],
+  "flow": [
+   {
+    "title": "🐙 Count the arms",
+    "teach": "<p>Grown-up, read this aloud. The giant Pacific octopus is big. It has 8 arms. It has no bones.</p><p>This is the one drawing this week. He draws on the worksheet. He does not need extra paper.</p>",
+    "sheets": [
+     "How many arms? <span class=\"countbox\"></span>",
+     "Draw the giant Pacific octopus in the box. Give it 8 arms.<span class=\"work tall\"></span>"
+    ]
+   },
+   {
+    "title": "🔤 Read and write big",
+    "teach": "<p>Grown-up, name the pictures first: a whale for big, a red circle, a box.</p>",
+    "sheets": [
+     "Draw a line from each word to its picture.<div class=\"match\"><div class=\"mcol\"><div class=\"mword\">big</div><div class=\"mword\">red</div><div class=\"mword\">box</div></div><div class=\"mcol\"><div class=\"mpic\">📦</div><div class=\"mpic\">🐳</div><div class=\"mpic\">🔴</div></div></div>",
+     "Circle every <b>like</b>: I like it. I like fish.<br>Trace:<div class=\"trace\">It is big.</div>Write <b>big</b>: <span class=\"writebox\"></span>"
+    ]
+   },
+   {
+    "title": "Stretch, only if you want it",
+    "teach": "<p>Example: 5 − 1 = 4. Start at 5 and hop back 1.</p>",
+    "sheet": "The octopus hides 2 arms. 8 − 2 = <span class=\"countbox\"></span>."
+   }
+  ],
+  "challenge": "",
+  "adult": "<p>You read aloud. This is the only drawing of the week. Count the arms he drew. The written 8 comes from the reading. If his picture has a different number of arms, praise the try and have him add or erase until he can count 8, then score it.</p><p>Problem 5 is optional. Do not ask him for Henry's four sentences.</p>",
+  "parentKey": {
+   "assess": "Score the 8, a drawing with 8 arms, the word match, and writing big. The take-away is optional.",
+   "items": [
+    {
+     "q": "1",
+     "a": "8."
+    },
+    {
+     "q": "2",
+     "a": "An octopus drawing with 8 arms he can count."
+    },
+    {
+     "q": "3",
+     "a": "big to the whale, red to the red circle, box to the box."
+    },
+    {
+     "q": "4",
+     "a": "Both <b>like</b> words circled. He traces the sentence and writes <b>big</b>."
+    },
+    {
+     "q": "5",
+     "a": "Optional. 6."
+    }
+   ]
+  }
+ }
+}

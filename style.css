@@ -15,7 +15,7 @@ button.act{font-size:1.1rem;padding:.6rem 1.2rem;border-radius:10px;border:3px s
 .parent input,.parent select{width:100%}
 .printbig{display:block;width:100%;font-size:2rem;font-weight:900;padding:1.2rem;border:5px solid #000;border-radius:20px;background:#22c55e;color:#fff;box-shadow:6px 6px 0 #000;cursor:pointer;margin-bottom:1rem}
 .parent code{display:block;background:#0f172a;color:#e2e8f0;padding:.6rem;word-break:break-all;user-select:all}
-@page{size:letter;margin:0.5in}
+@page{size:letter;margin:0.4in}
 @media print{html,body{background:#fff!important}body *{visibility:hidden}#ws,#ws *{visibility:visible}
 #ws{position:absolute;left:0;top:0;width:7.5in;max-height:10in;overflow:hidden;padding:0;font-size:14pt;color:#000;page-break-inside:avoid;break-inside:avoid}
 #ws h2{font-size:18pt;margin:0 0 .2in}#ws li{margin-bottom:.9in;break-inside:avoid}.henry,.frankie{background:none!important}}
@@ -42,7 +42,10 @@ details.guide img{display:block;width:100%;max-width:480px;border:2px solid #333
 .task h3{margin:.1rem 0 .4rem}
 .teach{font-size:1.05em;line-height:1.45}
 .teach pre,.sheet pre{font-family:ui-monospace,monospace;font-size:.95em;line-height:1.2;background:#f8fafc;padding:.3rem .5rem;overflow:auto}
+.weektheme{margin:.2rem 0 .45rem;font-weight:800}
 .gfig{margin:.4rem 0}.gfig img{display:block;width:100%;max-width:460px;background:#fff;border:3px solid #111;border-radius:10px}
+.turn img{max-width:100%;height:auto;background:#fff;border:2px solid #111;border-radius:8px}
+#ws img{display:block;max-width:100%;height:auto;background:#fff;border:2px solid #111;border-radius:8px;margin:.06in 0}
 .gfig figcaption{font-weight:700;margin-top:.2rem}
 .turn{background:#fffbeb;border:3px dashed #111;border-radius:10px;padding:.45rem .6rem;margin-top:.45rem}
 .donebox{background:#dcfce7;color:#111;border:3px solid #166534;border-radius:12px;padding:.45rem .7rem}
@@ -71,18 +74,23 @@ details.guide img{display:block;width:100%;max-width:480px;border:2px solid #333
  html,body,.henry,.frankie,.wrap,.card{height:auto!important;max-height:none!important;overflow:visible!important;min-height:0!important}
  .wrap>*:not(.card),.card>*:not(#ws),.card+.card{display:none!important}
  #ws.plain{display:block!important;position:static!important;left:auto!important;top:auto!important;max-height:none!important;overflow:visible!important;width:7.5in;font-size:14pt}
- #ws.plain h2{font-size:16pt;margin:0 0 .08in}
- #ws.plain li{margin-bottom:.12in;break-inside:avoid;page-break-inside:avoid}
+ #ws.plain h2{font-size:15pt;margin:0 0 .04in}
+ #ws.plain li{margin-bottom:.06in;break-inside:avoid;page-break-inside:avoid}
  #ws .work.mid{min-height:1in}
  #ws .work.tall{min-height:2.5in}
  #ws .work.sub{min-height:.75in}
  #ws .cell{min-height:.65in}
  #ws.kid{font-size:22pt;line-height:1.15}
- #ws.kid h2{font-size:24pt;margin:0 0 .02in}
- #ws.kid p{margin:.02in 0}
+ #ws.kid h2{font-size:20pt;margin:0}
+ #ws.kid p{margin:0;line-height:1.05}
+ #ws.kid .trace{margin:0;line-height:1}
  #ws.kid ol{margin:.04in 0;padding-left:.35in}
  #ws.kid li{margin-bottom:.03in}
  #ws.kid li:last-child{margin-bottom:0}
  #ws.kid .mword,#ws.kid .mpic{min-height:.42in}
- #ws.kid .match{gap:.9in;margin:.02in 0}
+ #ws.kid .match{gap:.7in;margin:.02in 0}
+ #ws.kid .countbox{width:.7in;height:.36in;border-width:2px}
+ #ws.kid .mword,#ws.kid .mpic{min-height:.3in}
+ #ws.kid li{margin-bottom:0}
+ #ws img{max-height:1.15in;object-fit:contain;object-position:left center}
 }
