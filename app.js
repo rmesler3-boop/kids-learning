@@ -1,24 +1,26 @@
+import { hideTutor, syncTutor } from './tutor-ui.js';
 const $=s=>document.querySelector(s),app=$('#app');
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
 const iso=d=>d.toLocaleDateString('en-CA');
 const KIDS={henry:{n:'Henry',e:'🚀⚙️',cls:'henry'},frankie:{n:'Frankie',e:'🦸✏️',cls:'frankie'}};
 let INDEX=[];const get=d=>fetch('content/'+d+'.json').then(r=>r.ok?r.json():null);
-function home(){app.innerHTML=`<div class="home"><h1>🌵 Mesler Learning Lab 🌵</h1><div class="btns">
+function home(){hideTutor();app.innerHTML=`<div class="home"><h1>🌵 Mesler Learning Lab 🌵</h1><div class="btns">
 <button class="big bh" onclick="go('henry')">⚙️ HENRY 🚀</button><button class="big bf" onclick="go('frankie')">💥 FRANKIE 🦸</button></div>
 <div class="foot"><a href="#parents">Parents</a></div></div>`}
 function go(k){location.hash=k}
 let CAL=null;async function cal(){if(!CAL)CAL=await fetch('school-calendar.json').then(r=>r.json()).catch(()=>({nonSchoolDays:[],gradeSpecific:[]}));return CAL}
 function off(k,d){const w=new Date(d+'T12:00').getDay();if(w==0||w==6)return 'the weekend';const n=CAL.nonSchoolDays.find(x=>x.date==d);if(n)return n.label;const g=(CAL.gradeSpecific||[]).find(x=>x.date==d&&x.appliesTo.includes(k));return g?g.label:null}
 async function kid(k,date){const K=KIDS[k];await cal();const d=date||iso(new Date());const o=off(k,d);const c=o&&!date?null:await get(d);
- if(!c){app.innerHTML=`<div class="${K.cls}"><div class="wrap"><a href="#">🏠 Home</a><h1>${K.e} ${k=='henry'?"Henry's Engineering Lab":"Super Frankie!"}</h1>
+ if(!c){hideTutor();app.innerHTML=`<div class="${K.cls}"><div class="wrap"><a href="#">🏠 Home</a><h1>${K.e} ${k=='henry'?"Henry's Engineering Lab":"Super Frankie!"}</h1>
  <div class="card" style="text-align:center"><h2>🎉 No school today, no homework!</h2><p>${o?`Today is ${o}.`:'There is no lesson for today.'} ${k=='henry'?'Go build, explore, and have fun!':'Go play and draw, hero!'}</p></div>
  <div class="card">Past lessons: ${INDEX.map(x=>`<a href="#${k}/${x}">${x.slice(5)}</a>`).join(' · ')}</div><p><a href="#parents">Parents</a></p></div></div>`;return}
  const L=c[k];
  const head=`<div class="${K.cls}"><div class="wrap"><a href="#">🏠 Home</a><h1>${K.e} ${k=='henry'?"Henry's Engineering Lab":"Super Frankie!"}</h1>`;
  const foot=`<div class="card">Other days: ${INDEX.map(x=>`<a href="#${k}/${x}">${x.slice(5)}</a>`).join(' · ')}</div><p><a href="#parents">Parents</a></p></div></div>`;
- app.innerHTML=L.flow?head+flowCard(L,k,d,c)+foot:head+legacyCard(L,k,d,c)+foot}
+ app.innerHTML=L.flow?head+flowCard(L,k,d,c)+foot:head+legacyCard(L,k,d,c)+foot;
+ if(k==='henry')syncTutor(d,c);else hideTutor()}
 const DB=()=>JSON.parse(localStorage.kl||'{}'),save=o=>localStorage.kl=JSON.stringify(o);
-async function parents(){const db=DB(),rows=[];for(const d of INDEX){const c=await get(d);for(const k in KIDS){const r=db[d+'|'+k]||{};
+async function parents(){hideTutor();const db=DB(),rows=[];for(const d of INDEX){const c=await get(d);for(const k in KIDS){const r=db[d+'|'+k]||{};
  rows.push(`<tr><td>${d}</td><td>${KIDS[k].n}</td><td>${c.subject}</td><td><select data-id="${d}|${k}" data-f="score"><option></option>${[5,4,3,2,1].map(n=>`<option ${r.score==n?'selected':''}>${n}</option>`).join('')}</select></td>
  <td><input type="number" data-id="${d}|${k}" data-f="mins" value="${r.mins||''}"></td><td><input data-id="${d}|${k}" data-f="notes" value="${(r.notes||'').replace(/"/g,'&quot;')}"></td></tr>`)}}
  app.innerHTML=`<div class="parent"><div class="wrap"><a href="#">🏠 Home</a><h1>Parent Dashboard</h1><p>Score 1 (needs practice) – 5 (got it). Saved automatically on this device.</p>
@@ -41,6 +43,7 @@ function exp(){const a=document.createElement('a');a.href=URL.createObjectURL(ne
 function imp(i){i.files[0].text().then(t=>{save(JSON.parse(t));parents()})}
 async function route(){if(!INDEX.length)INDEX=await fetch('content/index.json').then(r=>r.json());const[h,d]=location.hash.slice(1).split('/');
  if(KIDS[h])kid(h,d);else if(h=='parents')parents();else home();scrollTo(0,0)}
+window.go=go;window.speakEl=speakEl;window.exp=exp;window.imp=imp;
 addEventListener('hashchange',route);route();
 
 function parentKeyHtml(L){const p=L.parentKey;if(!p)return '';return `<details class="key"><summary>Grown-up notes and answers</summary>${L.adult?`<div>${L.adult}</div>`:''}${p.assess?`<p><b>How to score:</b> ${p.assess}</p>`:''}${p.limits?`<p>${p.limits}</p>`:''}<ol>${(p.items||[]).map(it=>`<li><p><b>${it.q}</b></p><div>${it.a}</div></li>`).join('')}</ol></details>`}
