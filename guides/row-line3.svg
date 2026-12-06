@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" font-family="Arial, sans-serif" font-weight="bold">
+  <rect width="720" height="280" fill="#fff"/>
+  <text x="360" y="28" font-size="20" text-anchor="middle">Line 3, beginner keys: Merrily, merrily, merrily, merrily</text>
+  <g font-size="24" fill="#fff" text-anchor="middle">
+    <circle cx="70" cy="78" r="24" fill="#92400e"/><text x="70" y="86">C</text>
+    <circle cx="140" cy="78" r="24" fill="#92400e"/><text x="140" y="86">C</text>
+    <circle cx="210" cy="78" r="24" fill="#92400e"/><text x="210" y="86">C</text>
+    <circle cx="300" cy="78" r="24" fill="#dc2626"/><text x="300" y="86">G</text>
+    <circle cx="370" cy="78" r="24" fill="#dc2626"/><text x="370" y="86">G</text>
+    <circle cx="440" cy="78" r="24" fill="#dc2626"/><text x="440" y="86">G</text>
+  </g>
+  <text x="250" y="122" font-size="16" text-anchor="middle">Mer-ri-ly, mer-ri-ly,</text>
+  <g font-size="24" fill="#fff" text-anchor="middle">
+    <circle cx="70" cy="168" r="24" fill="#eab308"/><text x="70" y="176" fill="#111">E</text>
+    <circle cx="140" cy="168" r="24" fill="#eab308"/><text x="140" y="176" fill="#111">E</text>
+    <circle cx="210" cy="168" r="24" fill="#eab308"/><text x="210" y="176" fill="#111">E</text>
+    <circle cx="300" cy="168" r="24" fill="#92400e"/><text x="300" y="176">C</text>
+    <circle cx="370" cy="168" r="24" fill="#92400e"/><text x="370" y="176">C</text>
+    <circle cx="440" cy="168" r="24" fill="#92400e"/><text x="440" y="176">C</text>
+  </g>
+  <text x="250" y="212" font-size="16" text-anchor="middle">mer-ri-ly, mer-ri-ly.</text>
+  <text x="360" y="248" font-size="15" text-anchor="middle">Use the same C as line 1. The usual tune starts this line on a higher C.</text>
+  <text x="360" y="268" font-size="15" text-anchor="middle">Diagram of letter names, not a photo of a piano.</text>
+</svg>
