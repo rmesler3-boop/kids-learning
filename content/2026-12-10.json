@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-10",
+ "subject": "art/music",
+ "theme": "Arctic Winter",
+ "henry": {
+  "title": "Line 3 and a Chord Turn",
+  "mission": "Play line 3 of Row, Row, Row Your Boat on the C you already know, then strum C, G, and C again while the count keeps going.",
+  "done": "You played line 3, you strummed C then G then C, and problems 1, 2, and 3 are marked.",
+  "sheetNote": "",
+  "words": [
+   [
+    "beat",
+    "a steady pulse you can count"
+   ],
+   [
+    "chord",
+    "more than one note at the same time"
+   ]
+  ],
+  "flow": [
+   {
+    "title": "🎹 Play line 3 on the C you know",
+    "teach": "<p>Row, Row, Row Your Boat is the same boat song as last week. It is not an Arctic song. You are adding the next line. A beat is a steady pulse.</p><p>Find C: the white key just to the left of the two black keys. Line 1 was C C C D E. Line 2 was E D E F G.</p><p>Line 3 has 12 letters. Some players jump to a higher C for the first three notes. This picture does not. Every C on the picture is the C from line 1.</p><p><b>Example of a same-letter group, from line 1:</b> C C C D E starts with 3 C notes. Count the C circles at the start of line 3 the same way, and stop before the first G.</p>",
+    "pics": [
+     [
+      "guides/piano-letters.svg",
+      "C is the white key just left of the two black keys."
+     ],
+     [
+      "guides/row-line3.svg",
+      "Line 3 letters. Diagram, not a photo of a piano."
+     ]
+    ],
+    "sheet": "Play every letter in the picture, left to right.<img src=\"guides/row-line3.svg\" alt=\"Line 3 letters in two rows: C C C G G G, then E E E C C C.\" style=\"max-width:100%;height:auto\"><br>a) How many C notes are at the start of line 3, before the first G? ______<br>b) I played all the letters in line 3. Circle: yes / not yet"
+   },
+   {
+    "title": "🎸 Strum C, then G, then C",
+    "teach": "<p>You already know C and G. C is the ring finger on the A string, fret 3. G uses three fingers: pointer on the C string at fret 2, middle finger on the A string at fret 2, ring finger on the E string at fret 3. The G string stays open.</p><p><b>Example, different from the chords:</b> walk 12 steps. The path turns at step 5 and again at step 9. Your feet keep the same pace. You do not freeze at a turn.</p><p>Strum down once on each count. Four downs on C, four downs on G, and four downs on C. The chord change is the turn. Your counting is the walking.</p>",
+    "pics": [
+     [
+      "guides/uke-c-chord.svg",
+      "Reminder. C: ring finger on the A string, fret 3."
+     ],
+     [
+      "guides/uke-g-chord.svg",
+      "Reminder. G: fingers 1, 2, and 3. The G string has no dot."
+     ]
+    ],
+    "sheets": [
+     "When the chord changes, your counting: stops / keeps going",
+     "I strummed four on C, four on G, and four on C, and the count kept going. Circle: yes / not yet<br>Chord reminder, not a question. C: ring finger on the A string, fret 3. G: pointer on the C string, fret 2; middle finger on the A string, fret 2; ring finger on the E string, fret 3. The G string stays open."
+    ]
+   }
+  ],
+  "challenge": "<p><b>Extra, not required.</b> Play line 3 again while a grown-up counts a steady 1 2 3 under the merrily groups.</p>",
+  "adult": "<p>The cello has a broken string. Leave it in the case. The guitar stays put today. This lesson does not use it.</p><p>He is a beginner. An honest try at line 3 and at the C–G–C strum is a full music score, together with problems 1a, 2, and 3. Problem 1b and problem 3 are his own yes. If a chord will not hold, score the try and the counting answer. Do not require a performance.</p><p>The usual melody often starts “merrily” on the next C above G. Today’s picture stays on the C from line 1. That is a beginner fingering, not a claim that the higher C is wrong. Do not mark him wrong for finding the higher C if he already can.</p><p>Both boys can share the piano and the ukulele. Pause the timer while you hand the instrument over.</p><p>After he plays, you can check the letter names here: <a href=\"https://www.piano-keyboard-guide.com/piano-notes-for-row-row-row-your-boat-very-easy-piano-tutorial/\">Piano Keyboard Guide: Row, Row, Row Your Boat</a>. Scroll to the letter notes. Line 3 is C C C G G G E E E C C C. Ignore any ads.</p>",
+  "parentKey": {
+   "assess": "Score a real try at line 3, a real try at four downs each on C, G, and C, problem 1a, and problem 2. Problems 1b and 3 are yes if he tried. The challenge is not scored.",
+   "items": [
+    {
+     "q": "1",
+     "a": "a) <b>3</b>.<br>b) Yes, if he tried the 12 letters. Not yet means finish the playing before a 5."
+    },
+    {
+     "q": "2",
+     "a": "<b>keeps going</b>."
+    },
+    {
+     "q": "3",
+     "a": "Yes, if he tried the three groups of four. Not yet means finish the strum before a 5."
+    },
+    {
+     "q": "Challenge",
+     "a": "Any real second play of line 3 while someone counts."
+    }
+   ]
+  }
+ },
+ "frankie": {
+  "title": "Three C Keys and a Hum",
+  "mission": "Add the beats, press C three times, strum four times, and write hum.",
+  "done": "You added the beats, circled yes for the keys and the strums, traced hum, and wrote hum.",
+  "sheetNote": "",
+  "words": [],
+  "flow": [
+   {
+    "title": "👏 Add four and four",
+    "teach": "<p>Grown-up, read this aloud. Clap 1 2 3 4, then 1 2 3 4 again.</p><p>Example: 2 + 2 = 4.</p>",
+    "sheet": "4 beats and 4 more beats. 4 + 4 = <span class=\"countbox\"></span>."
+   },
+   {
+    "title": "🎹 Press C three times",
+    "teach": "<p>Put his finger on C, the white key just left of the two black keys. He presses that same key three times. You may point. Sing “mer-ri-ly” on those three presses.</p>",
+    "pics": [
+     [
+      "guides/row-line3.svg",
+      "The first three letters are C C C."
+     ]
+    ],
+    "sheet": "I pressed C three times. Circle: yes / not yet"
+   },
+   {
+    "title": "🎸 Strum four times",
+    "teach": "<p>He strums down four times while you count 1 2 3 4. You may hold the ukulele neck. He does not have to press a chord.</p>",
+    "sheet": "I strummed four steady downs. Circle: yes / not yet"
+   },
+   {
+    "title": "🔤 Read and write hum",
+    "teach": "<p>Grown-up, say hum in three sounds: h… u… m… hum. Clap once for each sound.</p>",
+    "sheet": "Circle every <b>to</b>: I hum to you. We hum to dad.<br>Trace:<div class=\"trace\">hum</div>Write <b>hum</b>: <span class=\"writebox\"></span>"
+   },
+   {
+    "title": "Stretch, only if you want it",
+    "teach": "<p>Example: 3 + 1 = 4.</p>",
+    "sheet": "8 + 1 = <span class=\"countbox\"></span>."
+   }
+  ],
+  "challenge": "",
+  "adult": "<p>You hold the ukulele if he needs it. He does not need the G chord. The cello stays in the case. The guitar stays put. Problem 5 is optional. Circle yes only if he really pressed C three times and strummed four times.</p>",
+  "parentKey": {
+   "assess": "Score problems 1 through 4, including both yes circles if he tried. Problem 5 is optional.",
+   "items": [
+    {
+     "q": "1",
+     "a": "8."
+    },
+    {
+     "q": "2",
+     "a": "Yes, if he pressed C three times."
+    },
+    {
+     "q": "3",
+     "a": "Yes, if he strummed four steady downs."
+    },
+    {
+     "q": "4",
+     "a": "Both <b>to</b> words circled. He traces <b>hum</b> and writes <b>hum</b>."
+    },
+    {
+     "q": "5",
+     "a": "Optional. 9."
+    }
+   ]
+  }
+ }
+}

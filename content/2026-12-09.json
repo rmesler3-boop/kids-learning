@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-09",
+ "subject": "history",
+ "theme": "Arctic Winter",
+ "henry": {
+  "title": "A Snow House and a Stone Lamp",
+  "mission": "Read who used a snow house, what the stone lamp did, and why the walls were hard snow. Answer from that reading.",
+  "done": "Problems 1, 2, and 3 are filled in from the reading.",
+  "sheetNote": "",
+  "words": [
+   [
+    "iglu",
+    "an Inuktitut word that means house"
+   ],
+   [
+    "tupiq",
+    "a skin tent used in warmer weather"
+   ],
+   [
+    "qulliq",
+    "a stone oil lamp, said KU-lick"
+   ],
+   [
+    "insulator",
+    "a material that slows heat"
+   ]
+  ],
+  "flow": [
+   {
+    "title": "❄️ Read who used the snow house",
+    "teach": "<p>Inuit families and traveling hunters used a snow house in winter. The Inuktitut word iglu means house. The winter shelter in this reading is made of snow.</p><p>In warmer weather, traveling Inuit used a skin tent called a tupiq. Today, Inuit live in permanent houses. Some hunters still use a snow house as a shelter.</p>",
+    "pics": [
+     [
+      "guides/snow-house.svg",
+      "Diagram, not a photo. The reading names the shelter and the lamp."
+     ]
+    ],
+    "sheet": "a) The word iglu means ________.<br>b) The winter shelter in this reading is made of ________.<br>c) In warmer weather, traveling Inuit used a skin tent called a ________.<br>d) Today, Inuit live in permanent ________."
+   },
+   {
+    "title": "🪔 Read what the lamp did",
+    "teach": "<p>A qulliq is a stone oil lamp. Say it KU-lick. It burned oil from a seal or a whale. It gave the house heat and light. People also cooked over it.</p>",
+    "sheet": "a) The stone oil lamp is called a ________.<br>b) It burned oil from a seal or a ________.<br>c) Two things it gave the house were ________ and ________.<br>d) People also ________ over it."
+   },
+   {
+    "title": "🧱 Read why the walls are snow",
+    "teach": "<p>An insulator slows heat. Hard snow is a better insulator than solid ice. The snow walls slow heat leaving the house. That heat comes from people's bodies and from the qulliq.</p>",
+    "sheet": "a) Hard snow is a better ________ than solid ice.<br>b) The heat inside comes from people's ________ and from the ________."
+   }
+  ],
+  "challenge": "<p><b>Extra, not required.</b> Say qulliq the way the reading says it, then tell one thing people cooked or did beside it.</p>",
+  "adult": "<p>Score problems 1, 2, and 3 only. He answers from this reading. Do not grade a depth, a diameter, or a temperature on this page. Those numbers are not in his questions.</p><p>The snow-house page is the source for iglu, the winter snow dwelling, the tupiq, permanent houses today, snow as a better insulator than solid ice, and heat from bodies and the qulliq. Some Arctic regions also used other winter houses. This lesson does not say a snow house was the only home. A vent at the top of a snow house lets smoke and some heat out. Do not grade the vent. Inside air is not hot. Friday's reading is the place for the temperature numbers.</p><p>After he finishes: <a href=\"https://thecanadianencyclopedia.ca/en/article/igloo\">Canadian Encyclopedia: Igloo</a>. Read the opening and the paragraph that starts “Did you know?” <a href=\"https://uwaterloo.ca/indigenous/news/inuit-day-story-qulliq\">University of Waterloo: The Story of the Qulliq</a>. Read the paragraph that starts “The lamp is commonly made from soapstone.” Soapstone, the wick, and ceremonies are not on his sheet.</p>",
+  "parentKey": {
+   "assess": "Score problems 1, 2, and 3. A 5 means the blanks match the reading. The challenge is not scored.",
+   "items": [
+    {
+     "q": "1",
+     "a": "a) <b>house</b>.<br>b) <b>snow</b>.<br>c) <b>tupiq</b>.<br>d) <b>houses</b>."
+    },
+    {
+     "q": "2",
+     "a": "a) <b>qulliq</b>.<br>b) <b>whale</b>.<br>c) <b>heat</b> and <b>light</b>, either order.<br>d) <b>cooked</b>."
+    },
+    {
+     "q": "3",
+     "a": "a) <b>insulator</b>.<br>b) <b>bodies</b> and the <b>qulliq</b>. Oil lamp is acceptable for qulliq."
+    },
+    {
+     "q": "Challenge",
+     "a": "He says KU-lick, and names cooking, heat, or light."
+    }
+   ]
+  }
+ },
+ "frankie": {
+  "title": "Three Winter Moves",
+  "mission": "Do three moves, fill the number that makes 10, and write hat.",
+  "done": "You wrote how many moves you did, you filled the number that makes 10, you traced hat, and you wrote hat.",
+  "sheetNote": "",
+  "words": [],
+  "flow": [
+   {
+    "title": "🚪 Do the moves",
+    "teach": "<p>Grown-up, read this aloud. Example, different moves: clap, then hop. That is 2 moves.</p><p>His moves are: walk through a doorway, sit down, then point to a light. Each one is a move. He counts them.</p>",
+    "sheet": "How many moves did you do? <span class=\"countbox\"></span>"
+   },
+   {
+    "title": "🎩 Make 10",
+    "teach": "<p>A number bond splits one whole into two parts. Example: 10 and the parts 4 and 6, because 4 + 6 = 10.</p>",
+    "sheet": "5 hats are on the bed. How many more hats make 10? <span class=\"countbox\"></span>"
+   },
+   {
+    "title": "🔤 Read and write hat",
+    "teach": "<p>Grown-up, say hat, then h… a… t… hat.</p>",
+    "sheet": "Circle every <b>the</b>: The hat is red. The hat is wet.<br>Trace:<div class=\"trace\">hat</div>Write <b>hat</b>: <span class=\"writebox\"></span>"
+   },
+   {
+    "title": "Stretch, only if you want it",
+    "teach": "<p>Example: 4 − 1 = 3.</p>",
+    "sheet": "9 − 1 = <span class=\"countbox\"></span>."
+   }
+  ],
+  "challenge": "",
+  "adult": "<p>You read aloud. A doorway and any light in the room are enough. He does not draw. Problem 4 is optional. Do not ask him for Henry's lamp facts.</p>",
+  "parentKey": {
+   "assess": "Score the move count, the bond, and writing hat. The take-away is not scored.",
+   "items": [
+    {
+     "q": "1",
+     "a": "3."
+    },
+    {
+     "q": "2",
+     "a": "5. Check: 5 + 5 = 10."
+    },
+    {
+     "q": "3",
+     "a": "Both <b>the</b> words circled. He traces <b>hat</b> and writes <b>hat</b>."
+    },
+    {
+     "q": "4",
+     "a": "Optional. 8."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-11",
+ "subject": "language arts",
+ "theme": "Arctic Winter",
+ "henry": {
+  "title": "Four Sentences Inside a Snow House",
+  "mission": "Read two short parts about the inside of a snow house, answer from that reading, and write 4 sentences.",
+  "done": "Problems 1 and 2 are filled in, and 4 sentences are written on the lines.",
+  "sheetNote": "",
+  "words": [
+   [
+    "freezing",
+    "the point where water turns to ice, about 0°C"
+   ],
+   [
+    "about",
+    "a near number, not a measurement you took"
+   ],
+   [
+    "adjective",
+    "a word that describes"
+   ],
+   [
+    "because",
+    "a word that tells why"
+   ]
+  ],
+  "flow": [
+   {
+    "title": "🌡️ Read the air inside",
+    "teach": "<p>Inside a snow house, the air is often just above freezing. Freezing is the point where water turns to ice, about 0°C. Just above freezing means a little warmer than that.</p><p>With people and a qulliq inside, the air can get to about 15°C. About means the source gives a near number. It is not a thermometer reading from your house.</p>",
+    "sheet": "a) The air inside is often just above ________.<br>b) With people and a qulliq, the air can get to about ________°C."
+   },
+   {
+    "title": "🧥 Read the clothes and the lamp",
+    "teach": "<p>During the day, people kept their fur clothes on. The qulliq sat in the center of the house. People cooked and ate beside it.</p>",
+    "sheet": "a) During the day, the clothes were made with ________.<br>b) The lamp sat in the ________ of the house.<br>c) One thing people did beside the lamp was ________."
+   },
+   {
+    "title": "✍️ Write four sentences",
+    "teach": "<p>An adjective describes. Because tells why. Just-above-freezing air is cold, not hot. Fur can describe the clothes.</p><p><b>Example, about a thermos of soup, not a snow house:</b> The soup stays warm because the thermos slows heat. The soup is hot. A person pours it into a cup. People drink it at lunch. Hot is an adjective. Because tells why the soup stays warm.</p><p>Write four sentences about the snow house. Use your answers from problems 1 and 2.</p>",
+    "sheet": "Write one sentence on each line.<br>1. Tell what the daytime clothes were made with.<br>2. Use because to tell why the air can get to about 15°C.<br>3. Use an adjective about the clothes or the air.<br>4. Tell where the lamp sat, or one thing people did beside it.<span class=\"line\" style=\"height:.48in\"></span><span class=\"line\" style=\"height:.48in\"></span><span class=\"line\" style=\"height:.48in\"></span><span class=\"line\" style=\"height:.48in\"></span>"
+   }
+  ],
+  "challenge": "<p><b>Extra, not required.</b> Write a fifth sentence that uses the word fur.</p>",
+  "adult": "<p>Sentence 2 must use because. The reason has to come from this page: people and a qulliq are inside. He does not need Wednesday’s page for these four sentences.</p><p>The temperature sentences are from the Canadian Encyclopedia igloo article: often just above freezing, and as high as about 15°C with people and a lamp. Do not grade a Fahrenheit number. Do not tell him your living room is an igloo. Las Cruces does not have polar night, and this page does not teach polar night.</p><p>Score problems 1, 2, and 3. The challenge is not scored. After he writes, the same igloo page is enough if you want the source again: <a href=\"https://thecanadianencyclopedia.ca/en/article/igloo\">Canadian Encyclopedia: Igloo</a>. Read the inside-the-igloo paragraphs.</p>",
+  "parentKey": {
+   "assess": "Score problems 1, 2, and 3. A 5 means the facts match the reading and all 4 sentences are there, with because in sentence 2 and an adjective in sentence 3. The challenge is not scored.",
+   "items": [
+    {
+     "q": "1",
+     "a": "a) <b>freezing</b>.<br>b) <b>15</b>."
+    },
+    {
+     "q": "2",
+     "a": "a) <b>fur</b>.<br>b) <b>center</b>.<br>c) <b>cooked</b> or <b>ate</b>."
+    },
+    {
+     "q": "3",
+     "a": "Four sentences. 1 says the daytime clothes were fur. 2 uses because and names people, the qulliq, or both. 3 uses an adjective that fits this reading, such as fur or cold. Warm is fine only if it describes the clothes. 4 says the lamp sat in the center, or that people cooked or ate beside it. Sample: People wore fur clothes during the day. The air can get to about 15°C because a qulliq and people are inside. The air is cold. They ate beside the lamp."
+    },
+    {
+     "q": "Challenge",
+     "a": "Any extra sentence that uses fur."
+    }
+   ]
+  }
+ },
+ "frankie": {
+  "title": "One Snow House",
+  "mission": "Count the dots, draw one snow house, and write cap.",
+  "done": "You counted the dots, you drew one snow house, you traced the sentence, and you wrote cap.",
+  "sheetNote": "",
+  "words": [],
+  "flow": [
+   {
+    "title": "❄️ Count, then draw",
+    "teach": "<p>Grown-up, read this aloud. This is the one drawing this week. He draws on the worksheet.</p><p>Example for counting, different dots: ● ● is 2.</p><p>A snow house in the story is a house made of snow. He draws one.</p>",
+    "sheets": [
+     "Count the dots.<img src=\"guides/snow-dots.svg\" alt=\"Four round dots in a row. No number is printed.\" style=\"max-width:100%;height:auto\"><span class=\"countbox\"></span>",
+     "Draw one snow house.<span class=\"work tall\"></span>"
+    ]
+   },
+   {
+    "title": "🔤 Read and write cap",
+    "teach": "<p>Grown-up, say cap, then c… a… p… cap.</p>",
+    "sheet": "Circle every <b>in</b>: A cat is in a cap. A bug is in it.<br>Trace:<div class=\"trace\">A red cap.</div>Write <b>cap</b>: <span class=\"writebox\"></span>"
+   },
+   {
+    "title": "Stretch, only if you want it",
+    "teach": "<p>The bigger number is the one you say later. Example: 11 is more than 8.</p>",
+    "sheet": "Which is more? Circle: 12 &nbsp; 20"
+   }
+  ],
+  "challenge": "",
+  "adult": "<p>You read aloud. This is the only drawing of the week. Problem 4 is optional. Count the dots with him if he points at random. The picture has 4 dots and no printed number. Do not ask him for Henry’s four sentences.</p>",
+  "parentKey": {
+   "assess": "Score the dot count, a drawing of one snow house, and writing cap. The compare is not scored.",
+   "items": [
+    {
+     "q": "1",
+     "a": "4."
+    },
+    {
+     "q": "2",
+     "a": "One snow-house drawing."
+    },
+    {
+     "q": "3",
+     "a": "Both <b>in</b> words circled. He traces the sentence and writes <b>cap</b>."
+    },
+    {
+     "q": "4",
+     "a": "Optional. 20 is more than 12."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" font-family="Arial, sans-serif">
+  <rect width="640" height="240" fill="#fff"/>
+  <text x="320" y="26" font-size="20" font-weight="bold" text-anchor="middle">Diagram, not a photo. Do this after you predict.</text>
+  <path d="M70 150 C70 110 110 90 150 110 C170 80 230 90 240 130 L250 170 L80 170 Z" fill="#fde68a" stroke="#111" stroke-width="3"/>
+  <rect x="150" y="118" width="120" height="16" rx="7" fill="#94a3b8" stroke="#111" stroke-width="3"/>
+  <rect x="248" y="100" width="36" height="28" rx="4" fill="#e0f2fe" stroke="#111" stroke-width="3"/>
+  <text x="160" y="200" font-size="20" font-weight="bold" text-anchor="middle">ice on the metal spoon</text>
+  <text x="160" y="222" font-size="16" text-anchor="middle">hand closed on the handle</text>
+  <path d="M400 80 C430 60 500 60 530 90 C560 70 590 100 580 140 C600 170 560 200 520 190 C490 210 430 190 420 160 C390 150 380 110 400 80 Z" fill="#bfdbfe" stroke="#111" stroke-width="3"/>
+  <rect x="470" y="120" width="34" height="26" rx="4" fill="#e0f2fe" stroke="#111" stroke-width="3"/>
+  <text x="500" y="222" font-size="20" font-weight="bold" text-anchor="middle">ice in a dry sock</text>
+</svg>

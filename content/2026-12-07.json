@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-07",
+ "subject": "math",
+ "theme": "Arctic Winter",
+ "henry": {
+  "title": "Oil Jars: Multiply by a Fraction",
+  "mission": "Multiply a whole number by a fraction, check that same amount a second way, and find the missing whole number n. Practice mission: numbers are made up.",
+  "done": "Problems 1, 2, and 3 are filled in, and the work is in each box.",
+  "sheetNote": "Practice mission: numbers are made up.",
+  "words": [
+   [
+    "expression",
+    "math you write for a calculation, such as 4 × 2/5"
+   ],
+   [
+    "improper fraction",
+    "a fraction whose top is bigger than its bottom"
+   ],
+   [
+    "mixed number",
+    "a whole number written next to a fraction, such as 1 3/5"
+   ],
+   [
+    "equation",
+    "a math sentence that says both sides are equal"
+   ]
+  ],
+  "flow": [
+   {
+    "title": "✖️ Write the expression and multiply",
+    "teach": "<p>A whole number times a fraction means that many copies of the fraction. An expression is the math you write. Multiply the whole number by the top number. Keep the bottom number.</p><p>An improper fraction has a bigger top than bottom. A mixed number is a whole number and a fraction. Divide the top by the bottom. The answer is the whole number. The leftover is the new top.</p><p><b>Example, different numbers:</b> 4 × 2/5. The expression is 4 × 2/5. 4 × 2 = 8, so the fraction is 8/5. 8 ÷ 5 = 1 whole, with 3 left over. So 4 × 2/5 = 1 3/5.</p>",
+    "sheet": "<b>Lamp oil.</b> A made-up camp has 7 jars. Each jar is 5/6 full.<br>a) Expression: ______ × ______/______<br>b) Multiply the top: ______ × ______ = ______. Improper fraction: ______/______.<br>c) Write the mixed number. Show the division in the box.<span class=\"work mid\"></span>Mixed number: ______ ______/______"
+   },
+   {
+    "title": "👀 Check the same amount a second way",
+    "teach": "<p>One amount can be seen two ways. One way is a multiplication expression. The other way is a fraction of a whole number. Both ways must match.</p><p><b>Example, different numbers:</b> 6 × 1/3 and 1/3 of 6. Multiply: 6 × 1 = 6, so 6/3 = 2. Fraction of a group: 6 ÷ 3 = 2 in each part, and you take 1 part, so 2. Both views equal 2.</p>",
+    "sheet": "<b>Two views.</b> Use 8 × 3/4 and 3/4 of 8.<br>a) Multiply: 8 × 3 = ______. The fraction is ______/______. That equals ______.<br>b) Other view: 8 ÷ 4 = ______ in one part. Three parts: 3 × ______ = ______.<br>c) Do both views match? yes / no<span class=\"work sub\"></span>"
+   },
+   {
+    "title": "🔤 Find n so both sides match",
+    "teach": "<p>An equation says both sides are equal. The letter n stands for a missing whole number. If both fractions already have the same bottom, multiply n by the top on the left until it matches the top on the right.</p><p><b>Example, different numbers:</b> n × 2/9 = 8/9. Both bottoms are 9. So n × 2 = 8, and n = 4. Check: 4 × 2/9 = 8/9. Both sides match.</p>",
+    "sheet": "<b>Missing jars.</b> n × 3/8 = 15/8.<br>a) Both bottoms are ______. So n × 3 = ______. n = ______.<br>b) Check. Write the multiplication that shows both sides match.<span class=\"work mid\"></span>"
+   }
+  ],
+  "challenge": "<p><b>Extra, not required.</b> Long division can show a 0 in the answer. Example, different numbers: 406 ÷ 2. 2 into 4 is 2. 2 into 0 is 0. 2 into 6 is 3. The answer is 203. Check: 2 × 203 = 406.</p><p>Now try 3,015 ÷ 15. Show the 0 in the answer, and check by multiplying. Use the back of the sheet.</p>",
+  "adult": "<p>These jar counts are practice numbers, not a real supply list. Score problems 1, 2, and 3 only. The challenge is not part of the 15 minutes and is not scored.</p><p>This is the next fraction step after “a fraction of a group.” He multiplies a whole number by a fraction, sees that amount a second way, and solves n × (a fraction) when the bottoms already match. He is not asked to add unlike denominators or to divide 3,015 on the required sheet.</p>",
+  "parentKey": {
+   "assess": "Score problems 1, 2, and 3 only. A 5 means all three are correct and the work is shown. A 4 is one slip. The challenge is not scored.",
+   "items": [
+    {
+     "q": "1",
+     "a": "a) <b>7 × 5/6</b>.<br>b) 7 × 5 = <b>35</b>. Improper fraction <b>35/6</b>.<br>c) 35 ÷ 6 = 5 whole, remainder 5, so <b>5 5/6</b>."
+    },
+    {
+     "q": "2",
+     "a": "a) 8 × 3 = <b>24</b>. Fraction <b>24/4</b>, which equals <b>6</b>.<br>b) 8 ÷ 4 = <b>2</b>. 3 × 2 = <b>6</b>.<br>c) <b>Yes</b>. Both views are 6."
+    },
+    {
+     "q": "3",
+     "a": "a) Both bottoms are <b>8</b>. n × 3 = <b>15</b>, so n = <b>5</b>.<br>b) Check: <b>5 × 3/8 = 15/8</b>."
+    },
+    {
+     "q": "Challenge",
+     "a": "3,015 ÷ 15 = <b>201</b>. 15 into 30 is 2, 15 into 1 is 0, 15 into 15 is 1. Check: 15 × 201 = 3,015."
+    }
+   ]
+  }
+ },
+ "frankie": {
+  "title": "Hut Count",
+  "mission": "Fill the teen numbers, add, take away, finish the pattern, match the words, and write hut.",
+  "done": "Problems 1 through 6 are done, the words are matched, you traced the sentence, and you wrote hut.",
+  "sheetNote": "",
+  "words": [],
+  "flow": [
+   {
+    "title": "🧤 Count, add, and take away",
+    "teach": "<p>Grown-up, read this aloud. He can hop on the number line with his finger.</p><p>Example for adding, different numbers: 5 + 2. Start at 5, hop 2, land on 7.</p><p>Example for taking away, different numbers: 5 − 2. Start at 5, hop back 2, land on 3.</p>",
+    "sheets": [
+     "Fill the missing numbers: 12, 13, <span class=\"countbox\"></span>, 15, <span class=\"countbox\"></span>, 17, 18, <span class=\"countbox\"></span>, 20.",
+     "7 mittens are in a hut. 2 more come. 7 + 2 = <span class=\"countbox\"></span>.<div class=\"nums\">0 1 2 3 4 5 6 7 8 9 10 11 12</div>",
+     "8 boots. You move 3. 8 − 3 = <span class=\"countbox\"></span>."
+    ]
+   },
+   {
+    "title": "⭐ Finish the pattern",
+    "teach": "<p>A pattern repeats. Example, different pictures: ▲ ▲ ● ▲ ▲ ● ▲ ▲ ___. The next one is ●.</p>",
+    "sheet": "What comes next? 🧤 🧤 ⭐ 🧤 🧤 ⭐ 🧤 🧤 ____ Circle one: 🧤 &nbsp; ⭐"
+   },
+   {
+    "title": "🔤 Read and write hut",
+    "teach": "<p>Grown-up, name the pictures first: a hut, a cup, a pan. The pictures are not in the same order as the words.</p>",
+    "sheets": [
+     "Draw a line from each word to its picture.<div class=\"match\"><div class=\"mcol\"><div class=\"mword\">hut</div><div class=\"mword\">cup</div><div class=\"mword\">pan</div></div><div class=\"mcol\"><div class=\"mpic\"><img src=\"guides/pic-pan.svg\" alt=\"\" style=\"height:.55in;width:auto;border:0;background:transparent\"></div><div class=\"mpic\">🛖</div><div class=\"mpic\">☕</div></div></div>Circle every <b>we</b>: We sit. We nap.",
+     "Trace:<div class=\"trace\">We sit in a hut.</div>Write <b>hut</b>: <span class=\"writebox\"></span>"
+    ]
+   },
+   {
+    "title": "Stretch, only if you want it",
+    "teach": "<p>The bigger number is the one you say later when you count. Example: 11 is more than 8.</p>",
+    "sheet": "Which is more? Circle: 15 &nbsp; 19"
+   }
+  ],
+  "challenge": "",
+  "adult": "<p>You read every word aloud. Coins or beans are optional counters. Problem 7 is the stretch and is not scored. A capital or a small letter both count when he circles <b>we</b>.</p>",
+  "parentKey": {
+   "assess": "Score problems 1, 2, 3, 4, 5, and writing hut in problem 6. Problem 7 is optional. A 5 means those required parts are done.",
+   "items": [
+    {
+     "q": "1",
+     "a": "14, 16, and 19."
+    },
+    {
+     "q": "2",
+     "a": "9."
+    },
+    {
+     "q": "3",
+     "a": "5."
+    },
+    {
+     "q": "4",
+     "a": "The star. The pattern is two mittens, then a star."
+    },
+    {
+     "q": "5",
+     "a": "hut to the hut, cup to the cup, pan to the pan. Both <b>we</b> words circled."
+    },
+    {
+     "q": "6",
+     "a": "He traces the sentence and writes <b>hut</b>."
+    },
+    {
+     "q": "7",
+     "a": "Optional. 19 is more than 15."
+    }
+   ]
+  }
+ }
+}

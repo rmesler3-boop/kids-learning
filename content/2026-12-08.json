@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-08",
+ "subject": "science",
+ "theme": "Arctic Winter",
+ "henry": {
+  "title": "Heat on the Move",
+  "mission": "Read how heat moves, touch two spoons that sat in the same room, and test which ice cube melts more.",
+  "done": "You touched both spoons, you looked at both ice cubes, and problems 1, 2, and 3 are filled in.",
+  "sheetNote": "",
+  "words": [
+   [
+    "temperature",
+    "how hot or cold something is"
+   ],
+   [
+    "heat",
+    "energy moving from a warmer place to a cooler place"
+   ],
+   [
+    "conductor",
+    "a material that lets heat move through it quickly"
+   ],
+   [
+    "insulator",
+    "a material that slows heat"
+   ]
+  ],
+  "flow": [
+   {
+    "title": "🌡️ Read how heat moves",
+    "teach": "<p>Heat is energy moving from a warmer place to a cooler place. Temperature tells how hot or cold something is. Temperature is a description. Heat is energy on the move. They are not the same idea.</p><p>A conductor lets heat move through it quickly. Metal is a conductor. An insulator slows heat. Wood, plastic, and dry cloth are insulators.</p><p>A winter coat does not make heat. It slows heat leaving a person's body.</p>",
+    "sheet": "a) Heat moves from a ________ place to a ________ place.<br>b) Temperature tells how ________ or ________ something is.<br>c) Metal lets heat move quickly, so metal is a ________.<br>d) A winter coat slows heat, so a coat is an ________."
+   },
+   {
+    "title": "🥄 Touch both spoons",
+    "teach": "<p>Touch the metal spoon and the wood or plastic spoon. They sat in the same room, so they have the same temperature. Your hand is warmer than both. Heat moves from your hand into each spoon.</p><p><b>Example, different objects:</b> a metal tray and a wood board sit in the same room. The tray feels colder, because metal is a conductor and heat leaves your hand faster. The board is an insulator, so the feeling is weaker. Use that rule for your spoons.</p>",
+    "pics": [
+     [
+      "guides/spoon-test.svg",
+      "Diagram, not a photo. Touch the spoon on the left and the spoon on the right."
+     ]
+    ],
+    "sheet": "a) The two spoons have the same ________.<br>b) Which feels colder? Circle: metal / other<br>c) Heat leaves your hand faster through the metal spoon because metal is a ________."
+   },
+   {
+    "title": "🧊 Test the two ice cubes",
+    "teach": "<p>Predict first. Then do the test.</p><p><b>Example, different objects:</b> one ice cube sits on a metal tray. One ice cube sits in a dry towel. Heat moves fast through metal, so the tray cube melts more. A dry wrap slows heat, so that cube melts less.</p><p>Your test uses a metal spoon and a dry sock. Put one ice cube in the spoon. Close your hand on the handle. Put the other ice cube in the dry sock, on the table. Count to 30 with a grown-up. Then look.</p>",
+    "pics": [
+     [
+      "guides/ice-wrap.svg",
+      "Diagram, not a photo. One ice cube is on the metal spoon. One is in the dry sock."
+     ]
+    ],
+    "sheet": "a) Before you count, which ice cube will melt more? Circle: metal spoon / dry sock<br>b) After you look, which made more water? Circle: metal spoon / dry sock / about the same<br>c) The dry sock is an ________."
+   }
+  ],
+  "challenge": "<p><b>Extra, not required.</b> Name one more insulator in the room, and say what it slows.</p>",
+  "adult": "<p><b>Setup, before his 15 minutes.</b> Set out one metal spoon and one wooden or plastic spoon that have sat in the room, not in a hot pot and not in the freezer. A dry sock. Two ice cubes stay in the freezer until Task 3. No stove and no hot water.</p><p>Watch him touch both spoons before he circles. Score the prediction from the metal-tray example: the ice on the metal spoon. Score problem 3b as what you both see. A small difference, or about the same after only 30 counts, is an honest observation. Do not mark that circle wrong for failing to melt on a schedule.</p><p>This lesson is conduction and insulation. It does not use density, floating, or cold water sinking. A coat and the sock do not make heat. Free electrons, convection, and radiation are not part of his score.</p><p>After he finishes, you can read the What's Going On section here: <a href=\"https://www.exploratorium.edu/snacks/cold-metal\">Exploratorium: Cold Metal</a>. It matches the spoon touch. Optional harder page, conduction only: <a href=\"https://www.bbc.co.uk/bitesize/articles/zh63ydm\">BBC Bitesize: Heat transfer</a>. Do not assign the electron paragraphs.</p>",
+  "parentKey": {
+   "assess": "Score problems 1, 2, and 3. A 5 means the reading answers and the prediction are correct, he did both tests, and 3b records what you saw. The challenge is not scored.",
+   "items": [
+    {
+     "q": "1",
+     "a": "a) <b>warmer</b> to <b>cooler</b>.<br>b) <b>hot</b> or <b>cold</b>, either order.<br>c) <b>conductor</b>.<br>d) <b>insulator</b>."
+    },
+    {
+     "q": "2",
+     "a": "a) <b>temperature</b>.<br>b) <b>metal</b>, if both spoons were at room temperature and he touched them.<br>c) <b>conductor</b>."
+    },
+    {
+     "q": "3",
+     "a": "a) <b>metal spoon</b>.<br>b) Whatever you both saw. About the same is acceptable.<br>c) <b>insulator</b>."
+    },
+    {
+     "q": "Challenge",
+     "a": "Any real insulator, such as a coat, a blanket, wood, or plastic, with the idea that it slows heat."
+    }
+   ]
+  }
+ },
+ "frankie": {
+  "title": "Cold Spoon, Dry Sock",
+  "mission": "Count the spoons, feel which one is colder, and write pot.",
+  "done": "You counted the spoons, circled which felt colder, traced pot, and wrote pot.",
+  "sheetNote": "",
+  "words": [],
+  "flow": [
+   {
+    "title": "🥄 Count and touch",
+    "teach": "<p>Grown-up, read this aloud. Let him touch a metal spoon and a wood or plastic spoon. Both sat in the room. They are not hot.</p><p>Example for counting, different objects: one hand and one more hand is 2.</p>",
+    "pics": [
+     [
+      "guides/spoon-test.svg",
+      "Diagram, not a photo. A metal spoon and a wood or plastic spoon."
+     ]
+    ],
+    "sheets": [
+     "Point to each spoon and count. <span class=\"countbox\"></span>",
+     "Which spoon feels colder? Circle: metal &nbsp; other"
+    ]
+   },
+   {
+    "title": "🔤 Read and write pot",
+    "teach": "<p>Grown-up, say pot in three sounds: p… o… t… pot. Then he traces and writes.</p>",
+    "sheets": [
+     "Circle every <b>and</b>: A pot and a pan. A lid and a pot.<br>Trace:<div class=\"trace\">pot</div>Write <b>pot</b>: <span class=\"writebox\"></span>"
+    ]
+   },
+   {
+    "title": "Stretch, only if you want it",
+    "teach": "<p>Example: 3 − 1 = 2. Start at 3 and hop back 1.</p>",
+    "sheet": "4 ice cubes. 1 melts away. 4 − 1 = <span class=\"countbox\"></span>."
+   }
+  ],
+  "challenge": "",
+  "adult": "<p>You read aloud. Use the same room-temperature spoons as Henry. He does not need the ice test. Do not hand him a spoon from the stove. Problem 4 is optional. Metal should feel colder. If he circles the other spoon, let him touch both again and circle after the second touch.</p>",
+  "parentKey": {
+   "assess": "Score the spoon count, the colder circle, and writing pot. The take-away is not scored.",
+   "items": [
+    {
+     "q": "1",
+     "a": "2."
+    },
+    {
+     "q": "2",
+     "a": "metal, after he has touched both room-temperature spoons."
+    },
+    {
+     "q": "3",
+     "a": "Both <b>and</b> words circled. He traces <b>pot</b> and writes <b>pot</b>."
+    },
+    {
+     "q": "4",
+     "a": "Optional. 3."
+    }
+   ]
+  }
+ }
+}
